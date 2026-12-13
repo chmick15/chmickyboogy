@@ -34,7 +34,18 @@ Sources secondaires, moins centrales mais utiles. Chacune a été vérifiée (ex
 - Certaines leçons « bass » du site visent en réalité le jeu de bass lines **sur guitare** (ex. « Learn To Walk The Bass », module guitare JA-201).
 - **Décision** : non retenu comme source du programme basse ; à re-vérifier seulement si besoin ponctuel.
 
-## Become A Bassist — à vérifier
+## Become A Bassist — fiche dédiée
 
-- Cité positivement sur Reddit (« I get a lot of free info from Become a bassist », [fil r/Bass](https://www.reddit.com/r/Bass/comments/hhp8xj/who_is_the_justinguitar_of_bass/)).
-- Site : becomeabassist.com. À cartographier lors de la phase 2 avant toute utilisation.
+- Voir [becomeabassist.md](becomeabassist.md) — cité deux fois positivement sur Reddit, confirmé.
+
+## Rich Brown — The Brownstone — fiche dédiée
+
+- Voir [rich-brown-brownstone.md](rich-brown-brownstone.md) — « great channel with lessons for beginners (and experienced players) » ([Beginner here! — r/Bass](https://www.reddit.com/r/Bass/comments/1bgxj6e/beginner_here/)).
+
+## eBassGuitar — fiche dédiée
+
+- Voir [ebassguitar.md](ebassguitar.md) — leçons débutantes gratuites, PDFs et jam tracks téléchargeables, cité par r/Bass pour les leçons fretboard.
+
+## r/Bass FAQ — fiche dédiée
+
+- Voir [rbass-faq.md](rbass-faq.md) — « The Ultimate Beginner's Guide », référentiel communautaire de départ.

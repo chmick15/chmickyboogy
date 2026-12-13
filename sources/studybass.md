@@ -35,6 +35,16 @@ StudyBass est conçu pour être suivi **dans l'ordre** via le Study Guide. Index
 
 **Total : ~162 leçons**, toutes gratuites.
 
+## La progression officielle : 3 curricula (vérifié sur [studybass.com/study-guide](https://www.studybass.com/study-guide/))
+
+| Curriculum | Niveau | Contenu (description officielle) |
+|---|---|---|
+| **StudyBass Fundamentals One** | Débutant | « Beginning bass guitar curriculum covering essential technique, basic music theory, reading notation, and foundational exercises. Start your bass journey here. » |
+| **StudyBass Fundamentals Two** | Intermédiaire | « Intermediate bass curriculum covering keys, diatonic chords, 12-bar blues, diminished chords, and fretboard note memorization. » |
+| **StudyBass Fundamentals Three** | Confirmé | « More technique. Melodic sequences. Major and minor scale harmony. Understanding note choice. Articulations and more. » |
+
+Le Study Guide propose aussi : quiz de révision, générateur de diagrammes de manche, routines de pratique construites à partir des leçons (« Organize your practice. Build routines from StudyBass lessons and track your progress »).
+
 ## Ce qu'en dit la communauté
 
 - « Definitely the best free online course » ([fil r/Bass](https://www.reddit.com/r/Bass/comments/18qusn9/got_a_bass_for_christmas_best_online_free_lessons/)).

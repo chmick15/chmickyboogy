@@ -60,3 +60,26 @@ Compilation de retours réels d'apprenants (Reddit r/Bass, forum TalkBass, forum
 3. **Le muting (étouffement des cordes)** est cité comme point fort de StudyBass — technique à traiter tôt.
 4. Se méfier des sources à modèle abonnement dans les recommandations (spam marketing signalé) ; privilégier le gratuit vérifié.
 5. Les livres de basse **gratuits en bibliothèque** sont une piste complémentaire à explorer (phase 2).
+
+## Ajouts (2e vague de recherche, décembre 2026)
+
+### r/Bass FAQ comme point d'entrée
+
+- « Please start with the FAQ in the sidebar. » — [absolute bass beginner, where do i start?](https://www.reddit.com/r/Bass/comments/1bzrfw2/absolute_bass_beginner_where_do_i_start_and_what/)
+- « Check out the FAQ https://www.reddit.com/r/Bass/wiki/faq — Tons of great information there. » — [Where to even start?](https://www.reddit.com/r/Bass/comments/1p6palp/where_to_even_start/) et [How do I start?](https://www.reddit.com/r/Bass/comments/1l4s2ho/how_do_i_start/)
+- La FAQ recommande elle-même BassBuzz : « If you have $200, Josh Fossgreen / BassBuzz's "Beginner to Badass" course is a good investment » — le gratuit de Josh est cité partout, le payant en option.
+
+### Sources complémentaires confirmées
+
+- « Study bass and bassbuz are both fantastic but also check out the link for **learning the fretboard at ebassguitar** » — [Beginner bassist!](https://www.reddit.com/r/Bass/comments/1mvklk5/beginner_bassist/)
+- « Rich Brown's 'The Brownstone' is also a great channel with lessons for beginners (and experienced players). » — [Beginner here!](https://www.reddit.com/r/Bass/comments/1bgxj6e/beginner_here/)
+- « There is one guy I never see mentioned here... is **Luke at becomeabassist.com**. » — [Beginner here!](https://www.reddit.com/r/Bass/comments/1bgxj6e/beginner_here/)
+- « Dan Hawkins is another great YouTuber » — [Beginner here!](https://www.reddit.com/r/Bass/comments/1bgxj6e/beginner_here/) (confirme Online Bass Courses)
+
+### Conseil récurrent sur le répertoire
+
+- « All you have to do is pick out 4-5 songs you like that are fairly easy with bass parts that are clearly heard, and figure them out by listening to them. » — [How do I start?](https://www.reddit.com/r/Bass/comments/1l4s2ho/how_do_i_start/) — apprendre par morceaux réels dès le début (principe repris dans la structure : un morceau par module).
+
+### Avertissement récurrent
+
+- « My only caution for a beginner is not to play so much that you literally develop blisters on blisters » — [How do I start?](https://www.reddit.com/r/Bass/comments/1l4s2ho/how_do_i_start/) — progresser sans se blesser (durable/callus à intégrer au module démarrage).

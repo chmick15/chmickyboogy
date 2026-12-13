@@ -4,38 +4,51 @@ Compilation **sourcée et vérifiée** de ressources gratuites pour apprendre la
 
 **Profil de l'apprenant** : basse électrique + ampli en main ; sait tenir l'instrument, connaît les cordes, joue le riff de « Seven Nation Army ». Point de départ : débutant.
 
-> Projet construit sur le modèle de [Monologo](https://github.com/chmick15/Monologo) (atelier stand-up) : documentation rigoureuse d'abord, programme structuré ensuite.
+> Projet construit sur le modèle de [Monologo](https://github.com/chmick15/Monologo) (atelier stand-up) : documentation rigoureuse d'abord, programme structuré ensuite — contenu pédagogique original **reformulé**, bibliographie complète, progression en phases.
 
 ## Comment ce repo est construit
 
 | Dossier | Contenu | Statut |
 |---|---|---|
-| [`sources/`](sources/) | Un fichier par source majeure : qui, quoi de gratuit (vérifié), retours de la communauté, rôle dans le programme | ✅ Phase 1 |
-| [`communaute/`](communaute/) | Compilation des retours réels d'apprenants (Reddit r/Bass, TalkBass) avec liens vers chaque citation | ✅ Phase 1 |
-| [`inventaire/`](inventaire/) | Les mêmes ressources, re-classées **par thème** d'apprentissage (démarrage, technique, théorie, groove, répertoire, pratique) | ✅ Phase 1 |
-| [`programme/`](programme/) | Le parcours d'apprentissage structuré construit sur ces ressources | ⏳ Phase 2 |
+| [`sources/`](sources/) | 10 fiches de sources : qui, quoi de gratuit (vérifié), retours de la communauté, rôle dans le programme | ✅ |
+| [`sources/bassbuzz-videos.md`](sources/bassbuzz-videos.md) | Catalogue complet des ~50 vidéos pédagogiques gratuites de BassBuzz, mappées sur le cursus | ✅ |
+| [`communaute/`](communaute/) | Compilation des retours réels d'apprenants (Reddit r/Bass, TalkBass) avec lien vers chaque citation | ✅ |
+| [`inventaire/`](inventaire/) | Les ressources re-classées **par thème** (démarrage, technique, théorie, groove, répertoire, pratique) | ✅ |
+| [`programme/`](programme/) | La formation : méthodologie, structure en 5 phases, bibliographie | 🔄 v1 en validation |
+| *(à venir)* | Modules détaillés reformulés, séances guidées, glossaire, application web locale | ⏳ Phase 2-3 |
 
 ## Le trio de tête (consensus de la communauté)
 
 1. **[BassBuzz](sources/bassbuzz.md)** — meilleure pédagogie vidéo gratuite pour débuter (rythme, feel, motivation). Chaîne YouTube 100 % gratuite.
-2. **[StudyBass](sources/studybass.md)** — le seul cursus **entièrement gratuit de bout en bout** (~162 leçons). Référence théorique, en texte.
+2. **[StudyBass](sources/studybass.md)** — le seul cursus **entièrement gratuit de bout en bout** (~162 leçons, progression officielle en 3 curricula). Référence théorique, en texte.
 3. **[TalkingBass](sources/talkingbass.md)** — la plus grande bibliothèque de leçons vidéo gratuites (« a gold mine » selon r/Bass).
 
-Compléments : [Online Bass Courses (Dan Hawkins)](sources/autres-sources.md), [Cambridge Bass Lessons](sources/autres-sources.md), [Cover Solutions](sources/autres-sources.md), [outils gratuits](sources/outils-gratuits.md) (Songsterr, Ultimate Guitar, backing tracks).
+Sources d'appui : [eBassGuitar](sources/ebassguitar.md), [Become A Bassist](sources/becomeabassist.md), [Rich Brown — The Brownstone](sources/rich-brown-brownstone.md), [Cambridge Bass Lessons](sources/autres-sources.md), [Cover Solutions](sources/autres-sources.md), [r/Bass FAQ](sources/rbass-faq.md), [Online Bass Courses](sources/autres-sources.md), [outils gratuits](sources/outils-gratuits.md) (Songsterr, Ultimate Guitar, backing tracks).
+
+## La formation en un coup d'œil
+
+5 phases, 24 modules, chaque module ancré dans ses sources (détail dans [`programme/structure-formation.md`](programme/structure-formation.md)) :
+
+1. **Fondations** (≈ 4 semaines) — démarrer propre, première tab, les 12 notes, premiers riffs
+2. **Technique et propreté** (≈ 6 semaines) — muting, mains, fretboard, routine quotidienne
+3. **Langage musical** (≈ 8 semaines) — gamme majeure, tonalités, blues 12 mesures, fills
+4. **Groove, accords et styles** (≈ 10 semaines) — syncopation, arpèges, funk, slap, jeu avec un batteur
+5. **Autonomie** (en continu) — ear training, transcription, jam, pratique auto-dirigée
 
 ## Méthodologie
 
-1. **Collecte** : identifier les sources régulièrement citées par la communauté de bassistes (Reddit r/Bass, forum TalkBass, forum BassBuzz).
-2. **Vérification** : contrôler sur le site source ce qui est réellement gratuit (et ce qui est payant — signalé explicitement, ex. « Beginner to Badass » de BassBuzz est payant et exclu).
-3. **Retours** : ne garder une source comme pilier que si les retours d'apprenants sont convergents ; les avis mitigés sont documentés comme tels (ex. Scott's Bass Lessons).
-4. **Structuration** : classer par thème dans `inventaire/`, puis construire le programme dans `programme/` — sans jamais créer de contenu pédagogique original ni reproduire de tablature.
+1. **Collecte** : identifier les sources régulièrement citées par la communauté (Reddit r/Bass, TalkBass, forum BassBuzz).
+2. **Vérification** : contrôler sur le site source ce qui est réellement gratuit (les offres payantes sont signalées et exclues).
+3. **Retours** : ne garder comme pilier que les sources aux retours d'apprenants convergents ; documenter les avis mitigés (ex. Scott's Bass Lessons).
+4. **Structuration** : classer par thème (`inventaire/`), puis construire le programme (`programme/`).
+5. **Reformulation** : le contenu pédagogique du programme sera écrit par nous, en français — concepts et progressions venus des sources, formulation originale, chaque module citant ses sources (règle détaillée dans [`programme/methodologie.md`](programme/methodologie.md)).
 
 ## Décisions du projet
 
 - **Langue** : repo et documentation en français ; titres originaux (anglais) des vidéos/cours conservés tels quels.
 - **Gratuit strict** : seules les ressources réellement gratuites sont retenues ; les options payantes sont signalées et exclues du programme.
-- **Pas de reproduction** : on lie, on ne copie pas (respect du travail des auteurs des leçons).
+- **Droits d'auteur** : on lie, on ne copie pas — pas de transcription des leçons, pas de reproduction de tabs (comme dans Monologo : « Contenu original inspiré des approches de..., voir bibliographie »).
 
 ## Sources
 
-Voir [`sources/`](sources/) — chaque fiche contient ses liens de vérification (sites officiels, fils Reddit, forums).
+Voir [`sources/`](sources/) — chaque fiche contient ses liens de vérification (sites officiels, fils Reddit, forums). Bibliographie complète : [`programme/bibliographie.md`](programme/bibliographie.md).

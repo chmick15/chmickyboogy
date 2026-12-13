@@ -1,18 +1,17 @@
-# programme — Phase 2 (à venir)
+# programme — la formation
 
-Ce dossier accueillera le **programme d'apprentissage structuré**, construit uniquement à partir des ressources compilées dans [sources/](../sources/) et [inventaire/](../inventaire/).
+Ce dossier contient le **programme d'apprentissage structuré**, construit uniquement à partir des ressources compilées dans [sources/](../sources/) et [inventaire/](../inventaire/).
 
-## Règles de construction (déjà fixées)
+| Fichier | Contenu |
+|---|---|
+| [methodologie.md](methodologie.md) | Comment la formation est construite : reformulation droits d'auteur, règles de contenu, architecture (modèle Monologo), justification sourcée |
+| [structure-formation.md](structure-formation.md) | La formation en 5 phases (Fondations → Technique → Langage musical → Groove & styles → Autonomie), 24 modules, jalons de sortie, séance type |
+| [bibliographie.md](bibliographie.md) | Bibliographie façon Monologo : chaque source avec son apport et son influence par phase |
 
-1. **Rien d'inventé** : chaque étape du programme pointera vers une ressource réelle, gratuite et vérifiée.
-2. **Structure inspirée de Monologo** ([github.com/chmick15/Monologo](https://github.com/chmick15/Monologo)) : phases → modules → séances guidées, avec suivi de progression et gamification légère.
-3. **Point de départ** : niveau « je tiens la basse, je connais les cordes, je joue Seven Nation Army ».
-4. **Objectif** : maîtrise progressive de la basse, vidéos en anglais (titres originaux conservés, décision bilingue).
+## Prochaines étapes
 
-## Prochaines étapes de la phase 2
-
-- [ ] Extraire la liste complète des vidéos gratuites BassBuzz via le [YouTube Video Guide](https://forum.bassbuzz.com/t/bassbuzz-youtube-video-guide/6940) et la mapper sur le cursus
-- [ ] Cartographier la [TalkingBass Lesson Map](https://www.talkingbass.net/lessonmap/) page par page
-- [ ] Lire le Study Guide StudyBass pour caler l'ordre des leçons
-- [ ] Définir les phases du programme (proposition à valider avec Nicolas)
-- [ ] Construire les séances types (durée, contenu, exercices, morceau)
+- [ ] Valider la structure en 5 phases avec Nicolas
+- [ ] Rédiger les modules détaillés (leçons reformulées + exercices), phase par phase, chaque module validé contre ses sources
+- [ ] Construire les séances guidées des premières semaines
+- [ ] Glossaire (modèle Monologo)
+- [ ] Phase 3 : application web 100 % locale (comme standup-workshop)

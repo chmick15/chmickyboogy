@@ -16,6 +16,7 @@
 ## Ce qui est gratuit et vérifié
 
 - **La chaîne YouTube complète** : leçons de débutant à avancé (technique, théorie, slap, groove, ear training). Josh décrit lui-même l'offre : « Lessons range from beginning scales and techniques to advanced slap bass and sweep arpeggios ».
+- **Catalogue complet des vidéos gratuites, mappé sur le cursus** : [sources/bassbuzz-videos.md](bassbuzz-videos.md) — ~50 vidéos pédagogiques listées avec le module du cours auquel chacune correspond (guide du forum validé par Josh).
 - **Leçons gratuites sur bassbuzz.com** : [bassbuzz.com/lessons](https://www.bassbuzz.com/lessons) référence des leçons gratuites en ligne en plus des cours payants.
 - **Guide communautaire des vidéos YouTube** : un membre du [forum BassBuzz](https://forum.bassbuzz.com/t/bassbuzz-youtube-video-guide/6940) maintient une liste de **toutes les vidéos pédagogiques de Josh sur YouTube**, avec pour chacune sa position dans le cursus « Beginner to Badass » et un lien vers la discussion du forum. C'est notre carte principale du contenu gratuit BassBuzz.
 - Vidéo vérifiée recommandée par la communauté pour démarrer : **« 7 Days to Learning Bass (BassBuzz) »** (cité dans [ce fil Reddit](https://www.reddit.com/r/Bass/comments/1qekibd/what_arethe_most_easy_to_learn_with_free_online/)).
