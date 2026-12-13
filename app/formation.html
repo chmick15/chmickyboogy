@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formation — ChmickyBoogy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="topnav">
+    <a href="index.html">← Accueil</a>
+    <a href="metronome.html">⏱️ Métronome</a>
+    <a href="accordeur.html">🎻 Accordeur</a>
+    <a href="suivi.html">📓 Journal</a>
+  </nav>
+  <h1 id="titre-phase">Phase I</h1>
+  <p class="sub" id="sous-titre"></p>
+
+  <div class="card">
+    <div class="row" style="justify-content:space-between">
+      <strong>Progression de la phase</strong>
+      <span class="big" id="global-pct" style="font-size:1.4rem">0 %</span>
+    </div>
+    <div class="bar" style="height:12px"><div id="global-bar" style="width:0%"></div></div>
+    <p class="foot">Coche une leçon, un exercice ou un mini-test quand c'est fait — tout est sauvegardé dans ce navigateur. Les notes de leçon aussi.</p>
+  </div>
+
+  <div id="modules"></div>
+
+  <p class="foot">Contenu original reformulé, inspiré des approches de BassBuzz, StudyBass, TalkingBass, DeBajoEléctrico, Carlos Laiz et 100 Lecciones de Bajo — voir <a href="https://github.com/chmick15/chmickyboogy/blob/main/programme/bibliographie.md" target="_blank" rel="noopener">bibliographie</a>. On lie, on ne copie pas.</p>
+</div>
+<script src="js/data-phase1.js"></script>
+<script src="js/formation.js"></script>
+</body>
+</html>

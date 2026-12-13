@@ -37,3 +37,29 @@ td, th { padding:6px 4px; border-bottom:1px solid var(--line); text-align:left; 
 .stat { font-size:1.6rem; font-weight:700; }
 .stat small { color:var(--dim); font-size:.85rem; font-weight:400; }
 .foot { color:var(--dim); font-size:.8rem; margin-top:8px; }
+
+.bar { background:var(--line); border-radius:6px; height:8px; overflow:hidden; margin:8px 0 12px; }
+.bar div { background:var(--acc); height:100%; transition:width .3s; }
+.mod-head { display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+.mod-head h2 { font-size:1.2rem; }
+.badge { background:var(--line); color:var(--dim); font-size:.7rem; border-radius:10px; padding:2px 8px; margin-left:8px; vertical-align:middle; }
+.mod-prog .pct { color:var(--acc); font-weight:700; }
+.objectif { color:var(--dim); font-size:.92rem; margin-bottom:14px; }
+h3 { font-size:.95rem; color:var(--acc); text-transform:uppercase; letter-spacing:.05em; margin:18px 0 8px; }
+.lecon, .exo { border-top:1px solid var(--line); padding:12px 0; }
+.chk { display:block; cursor:pointer; }
+.chk input { margin-right:6px; accent-color:var(--acc); }
+.chk strong { font-size:.98rem; }
+.chk input:checked ~ strong, .test:has(input:checked) { text-decoration:line-through; color:var(--dim); }
+.duree { background:var(--line); color:var(--dim); font-size:.75rem; border-radius:8px; padding:2px 8px; }
+.texte { color:var(--dim); font-size:.9rem; margin:6px 0 0 24px; }
+.liens { margin:8px 0 0 24px; display:flex; flex-wrap:wrap; gap:8px; }
+.lien { display:inline-block; background:#0c1014; border:1px solid var(--line); border-radius:8px; padding:5px 10px; font-size:.82rem; }
+.lien:hover { border-color:var(--acc2); text-decoration:none; }
+.note-zone { margin:8px 0 0 24px; }
+.note { width:100%; margin-top:6px; resize:vertical; }
+.exo.perso { border-left:3px solid var(--acc2); padding-left:10px; }
+.del-btn { font-size:.75rem; padding:3px 8px; margin:6px 0 0 24px; }
+.add-exo { border-top:1px dashed var(--line); margin-top:12px; padding-top:12px; }
+.test { font-size:.92rem; padding:6px 0; }
+.morceau { margin-top:16px; background:#0c1014; border-radius:8px; padding:10px 12px; font-size:.9rem; }
