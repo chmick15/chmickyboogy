@@ -23,7 +23,19 @@ Le problème qu'il résout est documenté par les sources elles-mêmes :
 
 **Notre valeur ajoutée = la structure et l'orchestration**, pas le contenu (qui reste aux sources, toutes liées).
 
-## 3. Les piliers et leurs rôles
+## 3. Langues de la formation
+
+L'apprenant parle couramment espagnol et français, et comprend/très bien s'exprime en anglais. La formation exploite ce trilinguisme :
+
+| Langue | Rôle | Ressources |
+|---|---|---|
+| **Français** | Langue du repo et des reformulations pédagogiques (leçons, exercices, séances guidées) | contenu original de ce repo |
+| **Anglais** | Sources primaires : piliers vidéo et théorique | BassBuzz, StudyBass, TalkingBass et appuis |
+| **Espagnol** | Sources complémentaires : double éclairage de chaque concept + styles latins | [Ernesto Martín (DeBajoEléctrico)](../sources/fuentes-espanol.md), [Carlos Laiz](../sources/fuentes-espanol.md), [100 Lecciones de Bajo](../sources/fuentes-espanol.md) |
+
+Règle appliquée : chaque concept reçoit une **recommandation vidéo bilingue** quand elle existe (une en anglais — BassBuzz/TalkingBass, une en espagnol — DeBajoEléctrico/100 Lecciones). Voir le même concept expliqué deux fois par deux professeurs différents est un atout pédagogique documenté, pas un doublon. Les titres originaux (anglais ou espagnol) sont conservés tels quels, jamais traduits.
+
+## 4. Les piliers et leurs rôles
 
 | Pilier | Rôle dans la formation | Pourquoi (consensus) |
 |---|---|---|
@@ -33,7 +45,9 @@ Le problème qu'il résout est documenté par les sources elles-mêmes :
 
 Sources d'appui : eBassGuitar (fretboard, PDFs), Become A Bassist, Rich Brown, Cambridge Bass Lessons, Cover Solutions, r/Bass FAQ, outils (Songsterr, Ultimate Guitar).
 
-## 4. Architecture (modèle Monologo transposé)
+Sources d'appui : eBassGuitar (fretboard, PDFs), Become A Bassist, Rich Brown, Cambridge Bass Lessons, Cover Solutions, r/Bass FAQ, outils (Songsterr, Ultimate Guitar). Sources en espagnol : DeBajoEléctrico, Carlos Laiz, 100 Lecciones de Bajo (détail dans [sources/fuentes-espanol.md](../sources/fuentes-espanol.md)).
+
+## 5. Architecture (modèle Monologo transposé)
 
 - **Phases** (comme les 5 phases de Monologo) → progression longue durée
 - **Modules** par phase → chacun avec objectif, durée estimée, leçons, exercices, sources citées
@@ -41,7 +55,7 @@ Sources d'appui : eBassGuitar (fretboard, PDFs), Become A Bassist, Rich Brown, C
 - **Suivi de progression** → modèle : StudyBass Study Guide (compte gratuit) + chaîne de pratique type Seinfeld (mécanique Monologo « Mi evolución »)
 - **Glossaire** des termes (modèle Monologo : 40+ termes, définitions reformulées)
 
-## 5. Règles de contenu
+## 6. Règles de contenu
 
 1. **Gratuit strict** : chaque ressource référencée est gratuite et vérifiée ; les payantes sont signalées et exclues.
 2. **On lie, on ne copie pas** : tabs, partitions et backing tracks restent chez leurs auteurs (Songsterr, TalkingBass, etc.).
@@ -49,7 +63,8 @@ Sources d'appui : eBassGuitar (fretboard, PDFs), Become A Bassist, Rich Brown, C
 4. **Jouer dès le premier jour** : les play-alongs avec tempo progressif (point fort BassBuzz salué par la communauté) dès la première séance.
 5. **Rythme/feel et muting traités tôt** : les deux points les plus crédités par la communauté (BassBuzz pour le feel, StudyBass pour le muting).
 6. **Un morceau par module** : ancrer chaque concept dans du répertoire réel (Songsterr/Ultimate Guitar + vidéos Cover Solutions).
+7. **Bilinguisme EN/ES des recommandations** : quand deux vidéos gratuites couvrent le même concept, citer les deux (une anglaise, une espagnole).
 
-## 6. Livrable final (phase 3)
+## 7. Livrable final (phase 3)
 
 Une application web 100 % locale comme Monologo (`standup-workshop`) : HTML/JS/CSS, sans backend, progression sauvegardée dans le navigateur, export/import de profil. Le dossier `programme/` en sera la source de données (comme `js/fr/data/modulos-*.js` chez Monologo).

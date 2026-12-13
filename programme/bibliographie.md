@@ -31,6 +31,19 @@ Apport : leçons courtes et ciblées (« very clear and exempt from any BS conte
 **Cover Solutions** (chaîne YouTube)
 Apport : morceaux joués par-dessus l'original avec piste de basse isolée — support du répertoire (Phase I-V).
 
+## Sources en espagnol
+
+> Langue courante de l'apprenant. Ces sources complètent les piliers anglophones : double éclairage des concepts et répertoire latin. Détail et vérifications dans [sources/fuentes-espanol.md](../sources/fuentes-espanol.md).
+
+**Ernesto Martín — DeBajoEléctrico** (YouTube [@debajoelectrico](https://www.youtube.com/@debajoelectrico))
+Apport : premier canal de habla hispana dédié à l'enseignement de la basse à atteindre 100 000 abonnés ([Solo Boadilla](https://www.soloboadilla.es/actualidad/noticia/news/el-primer-canal-de-youtube-en-espanol-de-bajo-electrico/)) ; professeur avec 20+ ans d'expérience. Dans ce programme : colonne vertébrale espagnole — démonstrations des concepts de base en langue maternelle de l'apprenant, en parallèle de BassBuzz, Phases I à III. Academia online payante : signalée, exclue.
+
+**Carlos Laiz — Making a Bass World** ([carloslaiz.com](https://www.carloslaiz.com/), YouTube [@CarlosLaiz](https://www.youtube.com/@CarlosLaiz))
+Apport : section **Zona Virtual** entièrement gratuite (contenu clé du canal + PDFs + backing tracks), cours débutants gratuits, exercices de digitación et harmonie appliquée au manche. Dans ce programme : technique (Phase II), exercices PDF et backing tracks, harmonie appliquée (Phases III-IV). Academia et ebooks payants : signalés, exclus.
+
+**100 Lecciones de Bajo** ([100lecciones.org/bajo](https://100lecciones.org/bajo/), YouTube [@100leccionesdebajo5](https://www.youtube.com/@100leccionesdebajo5))
+Apport : cours complet numéroté (50+ leçons gratuites, des premiers exercices de main droite jusqu'aux riffs et mélodies). Sa philosophie — « Todo lo aprendido... debe servirnos, al final, para ser capaces de tocar esos riffs y melodías... Aprender canciones es sin duda la última práctica » — conforte la règle « un morceau par module ». Dans ce programme : progression alternative 100 % espagnole et exercices gradués, toutes phases.
+
 ## Références communautaires
 
 **r/Bass FAQ — « The Ultimate Beginner's Guide »** ([reddit.com/r/Bass/wiki/faq](https://www.reddit.com/r/Bass/wiki/faq/))

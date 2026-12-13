@@ -10,7 +10,7 @@ Compilation **sourcée et vérifiée** de ressources gratuites pour apprendre la
 
 | Dossier | Contenu | Statut |
 |---|---|---|
-| [`sources/`](sources/) | 10 fiches de sources : qui, quoi de gratuit (vérifié), retours de la communauté, rôle dans le programme | ✅ |
+| [`sources/`](sources/) | 11 fiches de sources : qui, quoi de gratuit (vérifié), retours de la communauté, rôle dans le programme — dont les [sources en espagnol](sources/fuentes-espanol.md) | ✅ |
 | [`sources/bassbuzz-videos.md`](sources/bassbuzz-videos.md) | Catalogue complet des ~50 vidéos pédagogiques gratuites de BassBuzz, mappées sur le cursus | ✅ |
 | [`communaute/`](communaute/) | Compilation des retours réels d'apprenants (Reddit r/Bass, TalkBass) avec lien vers chaque citation | ✅ |
 | [`inventaire/`](inventaire/) | Les ressources re-classées **par thème** (démarrage, technique, théorie, groove, répertoire, pratique) | ✅ |
@@ -25,9 +25,13 @@ Compilation **sourcée et vérifiée** de ressources gratuites pour apprendre la
 
 Sources d'appui : [eBassGuitar](sources/ebassguitar.md), [Become A Bassist](sources/becomeabassist.md), [Rich Brown — The Brownstone](sources/rich-brown-brownstone.md), [Cambridge Bass Lessons](sources/autres-sources.md), [Cover Solutions](sources/autres-sources.md), [r/Bass FAQ](sources/rbass-faq.md), [Online Bass Courses](sources/autres-sources.md), [outils gratuits](sources/outils-gratuits.md) (Songsterr, Ultimate Guitar, backing tracks).
 
+Sources en espagnol (langue courante de l'apprenant — double éclairage des concepts + styles latins) : [DeBajoEléctrico (Ernesto Martín)](sources/fuentes-espanol.md), [Carlos Laiz](sources/fuentes-espanol.md), [100 Lecciones de Bajo](sources/fuentes-espanol.md).
+
 ## La formation en un coup d'œil
 
-5 phases, 24 modules, chaque module ancré dans ses sources (détail dans [`programme/structure-formation.md`](programme/structure-formation.md)) :
+5 phases, 24 modules, chaque module ancré dans ses sources (détail dans [`programme/structure-formation.md`](programme/structure-formation.md)). **Calibrage : objectif autonomie en 6 mois (~24 semaines), séances de 60 min extensibles à 90.**
+
+La progression rend les progrès visibles dans la théorie **et** la pratique : jalon de sortie par phase, mini-tests en fin de module (2 réussites d'affilée), enregistrements comparatifs, ligne de morceaux accumulés (~15 morceaux au fil du programme), chaîne de pratique quotidienne et auto-évaluation à 5 critères.
 
 1. **Fondations** (≈ 4 semaines) — démarrer propre, première tab, les 12 notes, premiers riffs
 2. **Technique et propreté** (≈ 6 semaines) — muting, mains, fretboard, routine quotidienne
@@ -45,7 +49,7 @@ Sources d'appui : [eBassGuitar](sources/ebassguitar.md), [Become A Bassist](sour
 
 ## Décisions du projet
 
-- **Langue** : repo et documentation en français ; titres originaux (anglais) des vidéos/cours conservés tels quels.
+- **Langue** : repo et documentation en français ; titres originaux (anglais ou espagnol) des vidéos/cours conservés tels quels ; recommandations vidéo bilingues EN/ES quand deux sources couvrent le même concept.
 - **Gratuit strict** : seules les ressources réellement gratuites sont retenues ; les options payantes sont signalées et exclues du programme.
 - **Droits d'auteur** : on lie, on ne copie pas — pas de transcription des leçons, pas de reproduction de tabs (comme dans Monologo : « Contenu original inspiré des approches de..., voir bibliographie »).
 

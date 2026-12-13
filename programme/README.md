@@ -4,8 +4,8 @@ Ce dossier contient le **programme d'apprentissage structuré**, construit uniqu
 
 | Fichier | Contenu |
 |---|---|
-| [methodologie.md](methodologie.md) | Comment la formation est construite : reformulation droits d'auteur, règles de contenu, architecture (modèle Monologo), justification sourcée |
-| [structure-formation.md](structure-formation.md) | La formation en 5 phases (Fondations → Technique → Langage musical → Groove & styles → Autonomie), 24 modules, jalons de sortie, séance type |
+| [methodologie.md](methodologie.md) | Comment la formation est construite : reformulation droits d'auteur, langues (FR repo / EN sources / ES complément), règles de contenu, architecture (modèle Monologo), justification sourcée |
+| [structure-formation.md](structure-formation.md) | La formation en 5 phases, 24 modules, calibrée pour l'autonomie en 6 mois (séances 60→90 min), jalons de sortie, séance type, mécanismes de progrès visibles |
 | [bibliographie.md](bibliographie.md) | Bibliographie façon Monologo : chaque source avec son apport et son influence par phase |
 
 ## Prochaines étapes

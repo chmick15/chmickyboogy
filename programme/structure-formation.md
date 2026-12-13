@@ -4,6 +4,8 @@
 
 **Profil de départ** : tient la basse, connaît les cordes, joue le riff de « Seven Nation Army ».
 
+**Calibrage (validation décembre 2026)** : objectif **autonomie en 6 mois** (~24 semaines), séances de **60 min** extensibles à 90 si la session accroche, rythme ~4-5 séances/semaine. Chaque phase alterne **théorie (≤ 1/3) et pratique (≥ 2/3)**, et se termine par un **jalon mesurable** : la progression est toujours visible.
+
 ---
 
 ## Phase I — Fondations (≈ semaines 1-4)
@@ -19,7 +21,7 @@
 
 **Jalon de sortie** : jouer 3 riffs complets en rythme avec le morceau, sans regarder ses deux mains en permanence.
 
-## Phase II — Technique et propreté (≈ semaines 5-10)
+## Phase II — Technique et propreté (≈ semaines 5-9)
 
 **Objectif** : un son propre partout sur le manche : muting, alternance des doigts, coordination.
 
@@ -33,7 +35,7 @@
 
 **Jalon de sortie** : passer les exercices « 5 Levels of Bass Finger Exercise » niveaux 1-3 à tempo, son propre (pas de notes parasites).
 
-## Phase III — Langage musical (≈ semaines 11-18)
+## Phase III — Langage musical (≈ semaines 10-16)
 
 **Objectif** : comprendre ce qu'on joue : gamme majeure, fondamentales, tonalités, blues 12 mesures.
 
@@ -47,7 +49,7 @@
 
 **Jalon de sortie** : suivre un blues 12 mesures dans n'importe quelle tonalité avec un backing track, ajouter des fills simples.
 
-## Phase IV — Groove, accords et styles (≈ semaines 19-28)
+## Phase IV — Groove, accords et styles (≈ semaines 17-24)
 
 **Objectif** : sonner comme un bassiste de groupe : syncopation, arpèges, funk, jeu avec un batteur.
 
@@ -61,7 +63,7 @@
 
 **Jalon de sortie** : tenir un groove funk de 2 minutes avec backing track, jouer 2 styles différents sur demande.
 
-## Phase V — Autonomie (≈ semaines 29+, en continu)
+## Phase V — Autonomie (à partir de la semaine 25 ≈ mois 6, en continu)
 
 **Objectif** : ne plus dépendre des tutos : oreille, transcription, jam, pratique auto-dirigée.
 
@@ -77,15 +79,32 @@
 
 ---
 
-## Séance type (45-60 min)
+## Séance type (60 min, extensible à 90)
 
 Structure inspirée des play-alongs BassBuzz (tempo progressif) et de l'organisation de Monologo (séances guidées) :
 
-1. **Échauffement** (5-10 min) — exercice technique du module en cours
-2. **Leçon** (10-15 min) — vidéo ou texte de la source du jour
-3. **Application** (15-20 min) — exercice avec backing track ou métronome, tempo progressif
-4. **Morceau** (10 min) — travail du répertoire du module
-5. **Note de progression** (2 min) — cocher sa séance, noter ce qui bloque
+1. **Échauffement** (10 min) — exercice technique du module en cours
+2. **Leçon** (15 min) — vidéo (anglais : BassBuzz / espagnol : Ernesto Martín, Carlos Laiz, 100 Lecciones) ou texte (StudyBass)
+3. **Application** (20 min) — exercice avec backing track ou métronome, tempo progressif
+4. **Morceau** (12 min) — travail du répertoire du module
+5. **Note de progression** (3 min) — cocher la séance, noter ce qui bloque
+
+**Si la séance accroche (extensions 90 min)** : +15 min de morceau, +15 min de jeu libre sur les backing tracks (le jeu libre improvisé est un objectif de la Phase IV-V, on l'entraîne dès le début).
+
+## Comment tu verras tes progrès (progrès visibles, exigeance explicite)
+
+Chaque mécanique ci-dessous est calquée sur ce qui a fait ses preuves dans les sources ou dans Monologo :
+
+1. **Jalon mesurable par phase** (déjà définis ci-dessus) — tu sais à chaque instant si tu as « le droit » de passer à la phase suivante.
+2. **Mini-test de fin de module** : jouer l'exercice du module à tempo, avec backing track, propre — 2 réussites d'affilée = module validé (logique play-along BassBuzz : le tempo monte seulement quand c'est propre).
+3. **Enregistrements comparatifs** : enregistrer 60 secondes de jeu au début de chaque phase, puis rejouer exactement le même passage à la fin — l'écart audible est le meilleur indicateur de progrès.
+4. **Ligne de morceaux accumulés** : chaque module ajoute un morceau jouable de bout en bout. Après 6 mois : ~15 morceaux jouables — la liste est la progression.
+5. **Chaîne de pratique** (mécanique Monologo « Mi evolución ») : une case cochée par jour de pratique, raches et records visibles.
+6. **Auto-évaluation de 5 critères** (mécanique Monologo) : propreté, timing, régularité du son, mémorisation, feel — notés 1-5 à chaque jalon, courbe de progression visible.
+
+## Théorie et pratique : le couple
+
+Chaque module suit le schéma : **théorie courte (le « pourquoi », ≤ 1/3 du temps) → application immédiate (le « comment », ≥ 2/3) → morceau qui l'utilise**. Justification sourcée : la théorie TalkingBass « can get a little into the weeds on theory if you're not looking for that » ; et l'approche 100 Lecciones de Bajo : « todo lo aprendido en cuanto a ritmos y patrones... debe servirnos, al final, para ser capaces de tocar esos riffs y melodías que escuchamos » — la théorie n'a de sens que si on l'entend dans un morceau.
 
 ## Théorie vs pratique
 
@@ -93,5 +112,4 @@ Ratio cible : **≥ 2/3 de pratique**. Justification sourcée : la théorie Talk
 
 ## Ce que ce document n'est pas encore
 
-- Les contenus détaillés des modules (leçons reformulées, exercices pas-à-pas) : c'est la phase 2 de rédaction, module par module, avec validation de chaque module contre ses sources.
-- La durée totale est indicative (rythme ~4 séances/semaine) ; à ajuster selon ton temps réel.
+- Les contenus détaillés des modules (leçons reformulées, exercices pas-à-pas) : c'est la phase 2 de rédaction, module par module, avec validation de chaque module contre ses sources — **Phase I d'abord** (décision : commencer à jouer pendant que le reste se rédige).
