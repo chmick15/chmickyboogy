@@ -68,3 +68,5 @@ Sources d'appui : eBassGuitar (fretboard, PDFs), Become A Bassist, Rich Brown, C
 ## 7. Livrable final (phase 3)
 
 Une application web 100 % locale comme Monologo (`standup-workshop`) : HTML/JS/CSS, sans backend, progression sauvegardée dans le navigateur, export/import de profil. Le dossier `programme/` en sera la source de données (comme `js/fr/data/modulos-*.js` chez Monologo).
+
+**L'app a démarré dès la phase 2 du projet** : les outils de séance existent déjà dans [`app/`](../app/) — métronome, accordeur (sons de référence), journal de pratique (chaîne + export/import) — en HTML/JS Web Audio, fonctionnant hors ligne depuis `file://`. La suite intégrera les leçons, le suivi de modules et le glossaire.

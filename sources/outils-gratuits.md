@@ -2,6 +2,8 @@
 
 Outils du quotidien pour pratiquer. Tous utilisables gratuitement (les options payantes sont signalées).
 
+**Voir aussi** : [outils-interactifs.md](outils-interactifs.md) (théorie et ear training gratuits : musictheory.net, teoria.com) et l'**app locale du repo** [`app/`](../app/) — métronome, accordeur et journal de pratique 100 % hors ligne.
+
 ## Tablatures jouables
 
 ### Songsterr

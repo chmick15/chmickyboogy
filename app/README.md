@@ -1,0 +1,25 @@
+# ChmickyBoogy — Atelier basse (application locale)
+
+> Application web **100 % locale**, sur le modèle de Monologo (`standup-workshop`) : HTML/JS/CSS, aucun serveur, aucune dépendance, aucune donnée qui quitte l'ordinateur. Ouvrir `index.html` dans un navigateur (double-clic suffit).
+
+## Outils inclus (v1)
+
+| Outil | Fichier | Fonction | Rôle dans le programme |
+|---|---|---|---|
+| ⏱️ **Métronome** | [metronome.html](metronome.html) | 30-240 BPM, mesures 2-6 temps, subdivisions (noires/croches/double-croches), temps accentué, tap tempo, volume | Exercices de rythme dès le module 1.2 ; le métronome est systématique dans toute la formation |
+| 🎻 **Accordeur** | [accordeur.html](accordeur.html) | Sons de référence E1-A1-D2-G2 (41.20 / 55.00 / 73.42 / 98.00 Hz) + méthode d'accordage en 5 étapes | Module 1.1 : accordage au début de chaque séance, mini-test « accorder en < 5 min » |
+| 📓 **Journal de pratique** | [suivi.html](suivi.html) | Chaîne de jours consécutifs, total de séances et de minutes, graphique 14 jours, notes de séance, **export/import .json** (profil portable, façon `.nrd` de Monologo) | Mécaniques « Mi evolución » (chaîne) et « progrès visibles » ; le graphique matérialise les 60→90 min/semaine |
+
+## Technique
+
+- Sons générés par **Web Audio API** (aucun fichier audio, aucun réseau) — le métronome utilise un scheduler avec look-ahead pour un tempo régulier, l'accordeur des oscillateurs sinus aux fréquences exactes des cordes à vide.
+- Progression stockée dans le `localStorage` du navigateur, clé `chmickyboogy_sessions` ; boutons Exporter/Importer pour sauvegarder ou changer de machine.
+- Testé à la syntaxe (`node --check`) ; fonctionne depuis `file://` sans configuration.
+
+## Note sur l'accordage à l'oreille
+
+L'accordeur joue des **sons de référence** : il faut comparer à l'oreille et ajuster les mécaniques. C'est volontaire : s'accorder soi-même (plutôt que laisser un accordeur chromatique décider) développe l'oreille, un objectif explicite de la Phase V.
+
+## Suite (phase 3 du projet)
+
+Cette application deviendra l'**atelier complet** : leçons de la formation intégrées, suivi de modules, glossaire, mini-tests — mêmes mécaniques que `standup-workshop` (XP, achievements), données dans `programme/`.

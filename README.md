@@ -10,11 +10,12 @@ Compilation **sourcée et vérifiée** de ressources gratuites pour apprendre la
 
 | Dossier | Contenu | Statut |
 |---|---|---|
-| [`sources/`](sources/) | 11 fiches de sources : qui, quoi de gratuit (vérifié), retours de la communauté, rôle dans le programme — dont les [sources en espagnol](sources/fuentes-espanol.md) | ✅ |
+| [`sources/`](sources/) | 12 fiches de sources : qui, quoi de gratuit (vérifié), retours de la communauté, rôle dans le programme — dont les [sources en espagnol](sources/fuentes-espanol.md) et les [outils interactifs](sources/outils-interactifs.md) | ✅ |
 | [`sources/bassbuzz-videos.md`](sources/bassbuzz-videos.md) | Catalogue complet des ~50 vidéos pédagogiques gratuites de BassBuzz, mappées sur le cursus | ✅ |
 | [`communaute/`](communaute/) | Compilation des retours réels d'apprenants (Reddit r/Bass, TalkBass) avec lien vers chaque citation | ✅ |
 | [`inventaire/`](inventaire/) | Les ressources re-classées **par thème** (démarrage, technique, théorie, groove, répertoire, pratique) | ✅ |
-| [`programme/`](programme/) | La formation : méthodologie, structure en 5 phases, bibliographie | 🔄 v1 en validation |
+| [`app/`](app/) | **Application locale 100 % hors ligne** : métronome (Web Audio), accordeur (sons E-A-D-G), journal de pratique (chaîne, graphique, export/import) — ouvrir `app/index.html` | ✅ v1 |
+| [`programme/`](programme/) | La formation : méthodologie, structure en 5 phases, bibliographie, **Phase I en détail** | 🔄 v1 en validation |
 | *(à venir)* | Modules détaillés reformulés, séances guidées, glossaire, application web locale | ⏳ Phase 2-3 |
 
 ## Le trio de tête (consensus de la communauté)

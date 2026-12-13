@@ -1,6 +1,6 @@
 # programme — la formation
 
-Ce dossier contient le **programme d'apprentissage structuré**, construit uniquement à partir des ressources compilées dans [sources/](../sources/) et [inventaire/](../inventaire/).
+Ce dossier contient le **programme d'apprentissage structuré**, construit uniquement à partir des ressources compilées dans [sources/](../sources/) et [inventaire/](../inventaire/). Les outils de séance (métronome, accordeur, journal de pratique) sont dans l'app locale : [app/](../app/).
 
 | Fichier | Contenu |
 |---|---|

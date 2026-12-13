@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accordeur — ChmickyBoogy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="topnav"><a href="index.html">← Accueil</a></nav>
+  <h1>Accordeur</h1>
+  <p class="sub">Sons de référence — joue la corde à vide, compare, ajuste. À faire au début de chaque séance (module 1.1).</p>
+
+  <div class="card">
+    <div class="strings" id="strings"></div>
+    <div class="row">
+      <button id="stop">Silence</button>
+      <div style="flex:1;min-width:140px">
+        <label for="vol">Volume</label>
+        <input type="range" id="vol" min="0" max="100" value="70">
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <strong>Comment accorder</strong>
+    <p style="color:var(--dim);font-size:.9rem;margin-top:8px">
+      1. Lance le son de la corde (E → A → D → G).<br>
+      2. Joue la même corde à vide sur ta basse.<br>
+      3. Si ta note est plus haute, détends la mécanique ; plus basse, tends-la.<br>
+      4. Approche toujours la justesse par le bas (tension montante) pour la stabilité.<br>
+      5. Rejoue les 4 cordes une seconde fois : s'accorder modifie la tension du manche.
+    </p>
+  </div>
+
+  <p class="foot">Astuce : commence la séance par un premier accordage rapide, puis re-vérifie à mi-séance.</p>
+</div>
+<script src="js/accordeur.js"></script>
+</body>
+</html>

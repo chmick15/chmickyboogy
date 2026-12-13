@@ -45,6 +45,15 @@ StudyBass est conçu pour être suivi **dans l'ordre** via le Study Guide. Index
 
 Le Study Guide propose aussi : quiz de révision, générateur de diagrammes de manche, routines de pratique construites à partir des leçons (« Organize your practice. Build routines from StudyBass lessons and track your progress »).
 
+### La leçon d'ouverture officielle : « The Elements of Music »
+
+La première leçon du Study Guide est [« The Elements of Music »](https://www.studybass.com/lessons/basics/the-elements-of-music/) (unité « From the Top », par Andrew Pouska) — une vue d'ensemble des éléments de base de la musique et de leur application à la basse. Deux idées directrices de cette leçon (reformulées) :
+
+- Tous les styles (rock, jazz, funk, blues, country…) utilisent **les mêmes éléments de base**, combinés différemment ; connaître ces blocs rend tout style abordable.
+- La philosophie assumée de Pouska : ce n'est pas une méthode « Play like a pro in 10 days! », cela demande patience et engagement — cohérent avec notre calibrage 6 mois.
+
+La leçon est paginée (4 pages) avec quiz intégré et suivi de progression via le compte gratuit.
+
 ## Ce qu'en dit la communauté
 
 - « Definitely the best free online course » ([fil r/Bass](https://www.reddit.com/r/Bass/comments/18qusn9/got_a_bass_for_christmas_best_online_free_lessons/)).

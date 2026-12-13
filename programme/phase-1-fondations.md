@@ -15,7 +15,7 @@
 ### Leçons
 
 **1.1.1 — Accorder sa basse, et le re-vérifier souvent**
-Un bassiste désaccordé ne peut pas progresser : l'oreille apprend sur des justes. Réflexe à installer : accordage **au début de chaque séance**, et re-vérification en cours de séance (les cordes neuves surtout se désaccordent vite). Tension : approcher la note par en-dessous pour ne pas casser la corde.
+Un bassiste désaccordé ne peut pas progresser : l'oreille apprend sur des justes. Réflexe à installer : accordage **au début de chaque séance**, et re-vérification en cours de séance (les cordes neuves surtout se désaccordent vite). Tension : approcher la note par en-dessous pour ne pas casser la corde. Outil : l'**accordeur local** de l'app ([app/accordeur.html](../app/accordeur.html)) joue les 4 sons de référence.
 - *Inspiré par* : BassBuzz, [« Your First Beginner Bass Lesson (7 Simple Steps) »](https://www.youtube.com/@BassBuzz) (étape accordage) — [sources/bassbuzz-videos.md](../sources/bassbuzz-videos.md)
 - *En espagnol* : Ernesto Martín — DeBajoEléctrico, [cours « Nivel Básico »](https://www.youtube.com/@debajoelectrico) ; [100 Lecciones de Bajo](https://100lecciones.org/bajo/), premières leçons (installation et mise en route)
 
@@ -55,7 +55,7 @@ Compilation des pièges récurrents cités par les sources : jouer trop fort pou
 ### Leçons
 
 **1.2.1 — Le temps, la chose non négociable**
-La basse est l'instrument qui relie rythme et harmonie : un bassiste juste mais irrégulier déstabilise tout le monde, un bassiste régulier mais avec une note décalée reste dans le morceau. Priorité absolue : la régularité. Travail systématique au métronome, toujours.
+La basse est l'instrument qui relie rythme et harmonie : un bassiste juste mais irrégulier déstabilise tout le monde, un bassiste régulier mais avec une note décalée reste dans le morceau. Priorité absolue : la régularité. Travail systématique au métronome, toujours — le **métronome local** de l'app fait ça hors ligne : [app/metronome.html](../app/metronome.html) (BPM, subdivisions croches, temps accentué, tap tempo).
 - *Inspiré par* : StudyBass, [rhythm](https://www.studybass.com/lessons/rhythm/) et [meter](https://www.studybass.com/lessons/meter/) ; BassBuzz, [« Practice THIS Daily (10 Mins) »](https://www.youtube.com/@BassBuzz)
 
 **1.2.2 — Les croches : le moteur du groove**
@@ -175,9 +175,11 @@ Séance type **60 min** (extension **90 min** : +15 min de morceau, +15 min de j
 | Échauffement technique | 10 min | Routine du moment (E2 module 1.1 → croches 1.2 → notes 1.3 → riff en cours 1.4) |
 | Leçon | 15 min | La leçon du module en cours (+ la vidéo EN puis la vidéo ES recommandée, en alternance) |
 | Application pratique | 25 min | Exercices du module, métronome, mini-test si fin de module |
-| Clôture | 5 min | Enregistrement du jour + note de suivi (ce qui a marché / à corriger) |
+| Clôture | 5 min | Enregistrement du jour + note de suivi (ce qui a marché / à corriger) — consigner la séance dans le **journal de pratique** : [app/suivi.html](../app/suivi.html) (chaîne de jours, minutes, graphique) |
 
 Répartition semaine par semaine : **S1** = module 1.1 · **S2** = 1.2 · **S3** = 1.3 · **S4** = 1.4 + mini-tests rattrapage. À raison de 4-5 séances/semaine, chaque module reçoit 4-5 séances ; la leçon change chaque séance, les exercices se répètent.
+
+Les outils de séance sont intégrés dans l'**app locale** du repo ([app/index.html](../app/index.html)) : accordeur (sons de référence E-A-D-G), métronome (BPM, subdivisions, tap tempo), journal de pratique (chaîne de jours, graphique 14 jours, export/import de profil). Tout fonctionne hors ligne, sans serveur.
 
 ## Jalon de sortie de la Phase I
 
