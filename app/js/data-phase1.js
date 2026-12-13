@@ -4,9 +4,6 @@
    Carlos Laiz et 100 Lecciones (voir programme/bibliographie.md).
    La leçon se suffit à elle-même ; les liens sont des supports facultatifs. */
 
-const BB = "https://www.youtube.com/@BassBuzz";
-const TB = "https://www.talkingbass.net/lessonmap/";
-const ES_CH = "https://www.youtube.com/@debajoelectrico";
 const CL = "https://www.carloslaiz.com/zona-virtual/";
 const CL100 = "https://100lecciones.org/bajo/";
 
@@ -39,8 +36,9 @@ const PHASE1 = {
           ],
           astuce: "S'accorder à l'oreille (comparer deux sons) plutôt que laisser un accordeur chromatique décider pour toi développe exactement l'oreille que tu travaillerons en Phase V.",
           liens: [
-            { label: "BassBuzz — Your First Beginner Bass Lesson (7 Simple Steps)", url: BB },
-            { label: "🇪🇸 DeBajoEléctrico — Curso Nivel Básico", url: ES_CH },
+            { label: "BassBuzz — Your First Beginner Bass Lesson (7 Simple Steps)", url: "https://youtu.be/7anFuDXV2j8" },
+            { label: "BassBuzz — Tune Your Bass (bonus : les 4 cordes, pas à pas)", url: "https://youtu.be/MjyFJYcr6-o" },
+            { label: "🇪🇸 DeBajoEléctrico — Curso de Bajo Eléctrico, Nivel Básico (playlist)", url: "https://www.youtube.com/playlist?list=PLhk3ZP_nccnGuQCWWPQIaSIy9sACbyWrn" },
             { label: "🛠️ Accordeur local", url: "accordeur.html" }
           ]
         },
@@ -56,7 +54,7 @@ const PHASE1 = {
           ],
           astuce: "Si ta basse « glisse » quand tu changes de position, la sangle est trop longue : l'instrument doit tenir tout seul, tes mains ne font que jouer.",
           liens: [
-            { label: "BassBuzz — 20 Tips I Wish I Knew as a Beginner Bassist", url: BB },
+            { label: "BassBuzz — 20 Tips I Wish I Knew as a Beginner Bassist", url: "https://youtu.be/Zz30hetlNi0" },
             { label: "StudyBass — Bass Technique", url: "https://www.studybass.com/lessons/bass-technique/" },
             { label: "🇪🇸 Carlos Laiz — Cours desde cero (Zona Virtual)", url: CL }
           ]
@@ -77,7 +75,7 @@ const PHASE1 = {
             "Répète sur 8 notes : à chaque note, demande-toi « quel geste puis-je retirer ? »."
           ],
           liens: [
-            { label: "BassBuzz — Are Your Hands *too small* to Play Bass? (5 BIG Mistakes)", url: BB },
+            { label: "BassBuzz — Are Your Hands *too small* to Play Bass? (5 BIG Mistakes)", url: "https://youtu.be/j3ygWtgWors" },
             { label: "StudyBass — Bass Technique", url: "https://www.studybass.com/lessons/bass-technique/" },
             { label: "🇪🇸 Carlos Laiz — Digitación et erreurs courantes", url: CL }
           ]
@@ -94,8 +92,8 @@ const PHASE1 = {
             "Ne jamais s'enregistrer : l'oreille dans le jeu ne perçoit pas ce que l'oreille d'auditeur perçoit. L'enregistrement est ton seul professeur objectif — 30 secondes suffisent."
           ],
           liens: [
-            { label: "BassBuzz — Beginner Bass Mistakes (5 Tips to Suck Less)", url: BB },
-            { label: "BassBuzz — 5 Beginner Bass Myths (Busted)", url: BB },
+            { label: "BassBuzz — Beginner Bass Mistakes (5 Tips to Suck Less)", url: "https://youtu.be/9rli05ruCB8" },
+            { label: "BassBuzz — 5 Beginner Bass Myths (Busted)", url: "https://youtu.be/dh07nFxnT-U" },
             { label: "r/Bass FAQ — The Ultimate Beginner's Guide", url: "https://www.reddit.com/r/Bass/wiki/faq/" }
           ]
         }
@@ -132,7 +130,9 @@ const PHASE1 = {
           liens: [
             { label: "StudyBass — Rhythm", url: "https://www.studybass.com/lessons/rhythm/" },
             { label: "StudyBass — Meter", url: "https://www.studybass.com/lessons/meter/" },
-            { label: "🛠️ Métronome local", url: "metronome.html" }
+            { label: "🛠️ Métronome local", url: "metronome.html" },
+            { label: "BassBuzz — Practice THIS Daily (10 Mins)", url: "https://youtu.be/riCDOFyRIZ4" },
+            { label: "BassBuzz — PDF gratuit : la routine complète + exercice avancé", url: "https://www.bassbuzz.com/go/practice-this" }
           ]
         },
         {
@@ -182,7 +182,7 @@ const PHASE1 = {
             "Si ça paraît lent et maladroit au début, c'est normal : c'est le geste qui portera tout ton jeu futur."
           ],
           liens: [
-            { label: "BassBuzz — Are You Plucking the Wrong Way? (Bass Technique Showdown)", url: BB },
+            { label: "BassBuzz — Are You Plucking the Wrong Way? (Bass Technique Showdown)", url: "https://youtu.be/VS0nUyMKYBQ" },
             { label: "StudyBass — Bass Technique", url: "https://www.studybass.com/lessons/bass-technique/" }
           ]
         }
@@ -218,7 +218,7 @@ const PHASE1 = {
           ],
           liens: [
             { label: "StudyBass — Basics", url: "https://www.studybass.com/lessons/basics/" },
-            { label: "🇪🇸 DeBajoEléctrico — théorie (notas en el mástil)", url: ES_CH }
+            { label: "🇪🇸 DeBajoEléctrico — Curso Nivel Básico (playlist, notas en el mástil)", url: "https://www.youtube.com/playlist?list=PLhk3ZP_nccnGuQCWWPQIaSIy9sACbyWrn" }
           ]
         },
         {
@@ -231,7 +231,7 @@ const PHASE1 = {
             "Conséquence : mémoriser une zone de 5 frettes sur 4 cordes, c'est connaître un motif transposable partout."
           ],
           liens: [
-            { label: "BassBuzz — Learn Your Bass Fretboard Notes (Easy Starter Method)", url: BB },
+            { label: "BassBuzz — Learn Your Bass Fretboard Notes (Easy Starter Method)", url: "https://youtu.be/tcok98Vk6uA" },
             { label: "StudyBass — Basics", url: "https://www.studybass.com/lessons/basics/" }
           ]
         },
@@ -247,7 +247,7 @@ const PHASE1 = {
           ],
           astuce: "Vise l'aisance, pas la récitation : les ancres doivent venir instantanément, même au milieu d'un morceau.",
           liens: [
-            { label: "BassBuzz — Learn Your Bass Fretboard Notes", url: BB }
+            { label: "BassBuzz — Learn Your Bass Fretboard Notes", url: "https://youtu.be/tcok98Vk6uA" }
           ]
         },
         {
@@ -294,9 +294,11 @@ const PHASE1 = {
             "Trois réservoirs sourcés et gratuits ci-dessous : les riffs « infratikables » de BassBuzz, les 30 riffs iconiques avec tabs fournies, et le top 20 de TalkingBass."
           ],
           liens: [
-            { label: "BassBuzz — 3 Beginner Bass Riffs (You Can't F**k Up)", url: BB },
-            { label: "BassBuzz — Top 30 Most Iconic Bass Riffs (tabs fournies)", url: BB },
-            { label: "TalkingBass — Top 20 Bass Riffs for Beginners", url: TB }
+            { label: "BassBuzz — 3 Beginner Bass Riffs (You Can't F**k Up) — bloqué au Royaume-Uni/Japon, tabs : Psycho Killer, 21 Guns, Walk on the Wild Side", url: "https://www.youtube.com/watch?v=fTaEJ6anqtg" },
+            { label: "BassBuzz — Top 30 Most Iconic Bass Riffs", url: "https://youtu.be/XP5Fr_ugxPY" },
+            { label: "Tabs Noteflight des 30 riffs (partitions jouables)", url: "https://www.noteflight.com/scores/view/b6aba8d47d8e6e620b177f33b0d55a0460bc8e5e" },
+            { label: "TalkingBass — Top 20 MUST KNOW Bass Riffs for Beginners (vidéo + tabs)", url: "https://youtu.be/resOFVe2exc" },
+            { label: "TalkingBass — page de la leçon Top 20 (tabs et tracks à télécharger)", url: "https://www.talkingbass.net/top-20-bass-riffs-beginners/" }
           ]
         },
         {
@@ -328,8 +330,10 @@ const PHASE1 = {
             "Les vidéos « basse isolée » (piste de basse extraite du mix) aident l'oreille à savoir quoi écouter dans le morceau."
           ],
           liens: [
-            { label: "BassBuzz — 5 Beginner Bass Lines to Show Off With", url: BB },
-            { label: "Cover Solutions — basse isolée par-dessus l'original", url: "https://www.youtube.com/results?search_query=Cover+Solutions+bass" }
+            { label: "BassBuzz — 5 Beginner Bass Lines to Show Off With (+How to Play 'Em Right)", url: "https://youtu.be/crO-k0sR4TM" },
+            { label: "Tabs Noteflight des 5 lignes (partitions jouables)", url: "https://www.noteflight.com/scores/view/49aca64b67e08e2e2c1840d665c0ef52058df64d" },
+            { label: "BassBuzz — Comment jouer avec un batteur", url: "https://youtu.be/PSw5uqkTPzs" },
+            { label: "CoverSolutions — play-along basse avec tabs dans la vidéo", url: "https://www.youtube.com/@CoverSolutions" }
           ]
         }
       ],

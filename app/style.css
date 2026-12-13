@@ -69,3 +69,29 @@ h3 { font-size:.95rem; color:var(--acc); text-transform:uppercase; letter-spacin
 .pts li { margin-bottom:4px; }
 .astuce { margin:10px 0 0 24px; background:#0c1014; border-left:3px solid var(--acc); border-radius:0 8px 8px 0; padding:8px 12px; font-size:.88rem; }
 .liens { margin-top:4px; }
+
+/* ---- Seance du jour ---- */
+.seance h2 { font-size: 1.2rem; }
+.sblock {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--border, #2a2a35);
+  border-radius: 8px;
+  margin: 8px 0;
+  cursor: pointer;
+}
+.sblock:hover { border-color: #5a6cff; }
+.sblock.checked { opacity: 0.55; text-decoration: line-through; }
+.sblock.checked .s-txt { text-decoration: line-through; }
+.sblock input { margin-top: 4px; }
+.s-time {
+  flex: 0 0 64px;
+  font-weight: 700;
+  color: #8fa2ff;
+  white-space: nowrap;
+}
+.s-body { flex: 1; }
+.s-txt { display: block; margin-top: 2px; opacity: 0.85; }
+.s-txt a { color: #8fa2ff; }

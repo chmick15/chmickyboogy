@@ -2,6 +2,7 @@
 const DONE_KEY = "cbj_done";
 const NOTES_KEY = "cbj_notes";
 const CUSTOM_KEY = "cbj_custom_ex";
+const SEANCE_KEY = "cbj_seance";
 
 function loadJSON(key, fallback) {
   try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch { return fallback; }
@@ -118,6 +119,65 @@ function renderAll() {
   root.innerHTML = PHASE1.modules.map(renderModule).join("");
   renderGlobalBar();
   bindModuleEvents(root);
+  renderSeance();
+}
+
+function todayStr() {
+  const d = new Date();
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+
+let seance = loadJSON(SEANCE_KEY, null);
+if (!seance || seance.date !== todayStr()) seance = { date: todayStr(), checks: [false, false, false, false, false] };
+
+function currentModule() {
+  for (const m of PHASE1.modules) {
+    const p = moduleProgress(m);
+    if (p.n < p.total) return m;
+  }
+  return PHASE1.modules[PHASE1.modules.length - 1];
+}
+
+function firstTodo(list) {
+  const next = list.find(x => !done.has(x.id));
+  return next || list[list.length - 1];
+}
+
+function renderSeance() {
+  const m = currentModule();
+  const lecon = firstTodo(m.lecons);
+  const exo = firstTodo(m.exercices);
+  const p = moduleProgress(m);
+  const blocs = [
+    { t: "Mise en route", d: "5 min", txt: "Accorde les 4 cordes (re-vérifie à la fin), règle sangle et posture. <a href=\"accordeur.html\">.accordeur local</a>" },
+    { t: "\u00c9chauffement", d: "10 min", txt: "Routines des modules déjà vus, au m\u00e9tronome : croches régulières, notes à nommer. <a href=\"metronome.html\">.métronome local</a>" },
+    { t: "Leçon", d: "15 min", txt: "Leçon du jour : <strong>" + esc(lecon.titre) + "</strong>. Lis le texte, les points clés, puis fais les étapes avec ta basse." },
+    { t: "Application", d: "25 min", txt: "Exercice prioritaire : <strong>" + esc(exo.titre) + "</strong> (" + esc(exo.duree) + "). Puis le morceau du module : <strong>" + esc(m.morceau) + "</strong>." },
+    { t: "Cl\u00f4ture", d: "5 min", txt: "Enregistre-toi 30 s, note UNE chose à corriger, coche ce qui est fait, inscrit la séance au <a href=\"suivi.html\">journal</a>." }
+  ];
+  const n = seance.checks.filter(Boolean).length;
+  const h = [];
+  h.push('<div class="card seance">');
+  h.push('<div class="row" style="justify-content:space-between"><h2 style="margin:0">\u25b6 S\u00e9ance du jour</h2><span class="badge">' + n + "/5 \u00b7 60 min</span></div>");
+  h.push('<p class="objectif">Bloc actuel : <a href="' + m.id + '"><strong>' + esc(m.num + " \u2014 " + m.titre) + "</strong></a> (" + p.n + "/" + p.total + " faits). C'est le premier module qui n'est pas termin\u00e9 — tout le reste attend son tour.</p>");
+  blocs.forEach((b, i) => {
+    const chk = seance.checks[i] ? " checked" : "";
+    h.push('<label class="sblock' + chk + '"><input type="checkbox" data-sb="' + i + '"' + chk + '>' +
+      '<span class="s-time">' + esc(b.d) + '</span><span class="s-body"><strong>' + esc(b.t) + '</strong> <span class="s-txt">' + b.txt + '</span></span></label>');
+  });
+  h.push('<p class="foot">Nouveau jour = nouveau panneau (tout se remet \u00e0 z\u00e9ro automatiquement). La le\u00e7on et l\'exercice affich\u00e9s suivent ta progression r\u00e9elle.</p>');
+  h.push("</div>");
+  const root = document.getElementById("seance-jour");
+  root.innerHTML = h.join("");
+  root.querySelectorAll("input[data-sb]").forEach(cb => {
+    cb.addEventListener("change", () => {
+      seance.checks[Number(cb.dataset.sb)] = cb.checked;
+      saveJSON(SEANCE_KEY, seance);
+      cb.closest(".sblock").classList.toggle("checked", cb.checked);
+      const n2 = seance.checks.filter(Boolean).length;
+      root.querySelector(".badge").textContent = n2 + "/5 \u00b7 60 min";
+    });
+  });
 }
 
 function bindModuleEvents(root) {
