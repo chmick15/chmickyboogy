@@ -63,3 +63,9 @@ h3 { font-size:.95rem; color:var(--acc); text-transform:uppercase; letter-spacin
 .add-exo { border-top:1px dashed var(--line); margin-top:12px; padding-top:12px; }
 .test { font-size:.92rem; padding:6px 0; }
 .morceau { margin-top:16px; background:#0c1014; border-radius:8px; padding:10px 12px; font-size:.9rem; }
+.lbl { color:var(--dim); font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; margin:10px 0 4px 24px; }
+.lbl-support { margin-top:12px; opacity:.7; }
+.pts { margin:0 0 0 40px; color:var(--txt); font-size:.9rem; }
+.pts li { margin-bottom:4px; }
+.astuce { margin:10px 0 0 24px; background:#0c1014; border-left:3px solid var(--acc); border-radius:0 8px 8px 0; padding:8px 12px; font-size:.88rem; }
+.liens { margin-top:4px; }

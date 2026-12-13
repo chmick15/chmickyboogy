@@ -1,7 +1,8 @@
 "use strict";
-/* Données pédagogiques Phase I — contenu original reformulé, inspiré des approches
-   de BassBuzz, StudyBass, TalkingBass, DeBajoEléctrico, Carlos Laiz et 100 Lecciones
-   (voir programme/bibliographie.md). Les liens pointent vers les sources, jamais de copie. */
+/* Données pédagogiques Phase I — contenu original complet, écrit pour ce programme,
+   inspiré des approches de BassBuzz, StudyBass, TalkingBass, DeBajoEléctrico,
+   Carlos Laiz et 100 Lecciones (voir programme/bibliographie.md).
+   La leçon se suffit à elle-même ; les liens sont des supports facultatifs. */
 
 const BB = "https://www.youtube.com/@BassBuzz";
 const TB = "https://www.talkingbass.net/lessonmap/";
@@ -24,20 +25,38 @@ const PHASE1 = {
         {
           id: "l111",
           titre: "1.1.1 — Accorder sa basse, et le re-vérifier souvent",
-          texte: "Un bassiste désaccordé ne peut pas progresser : l'oreille apprend sur des notes justes. Réflexe : accorder au début de chaque séance et re-vérifier à mi-séance (les cordes neuves surtout bougent). Approcher la justesse par en-dessous pour la stabilité.",
+          texte: "Un bassiste désaccordé ne peut pas progresser : ton oreille apprend sur ce qu'elle entend, et si elle entend faux, elle apprend faux. L'accordage n'est donc pas une formalité avant de jouer, c'est le premier acte musical de chaque séance.",
+          points: [
+            "Accorde au début de chaque séance, et re-vérifie à mi-séance : les cordes neuves surtout se désaccordent vite en se tassant.",
+            "Approche toujours la justesse par en-dessous (corde un peu trop basse, puis on tend) : la tension monte proprement et tient mieux.",
+            "Le diapason de référence, c'est le A (la 2e corde, 55 Hz) : accorde-la d'abord, puis accorde les autres cordes par rapport à elle ou à l'accordeur."
+          ],
+          etapes: [
+            "Ouvre l'accordeur local, lance le son de la corde E (41,20 Hz).",
+            "Joue ta corde E à vide et écoute : plus haute que la référence ? Détends la mécanique. Plus basse ? Tends-la.",
+            "Procède de même pour A (55 Hz), D (73,42 Hz) et G (98 Hz).",
+            "Rejoue les 4 cordes une seconde fois : tendre une corde modifie la tension du manche et désaccorde légèrement les autres."
+          ],
+          astuce: "S'accorder à l'oreille (comparer deux sons) plutôt que laisser un accordeur chromatique décider pour toi développe exactement l'oreille que tu travaillerons en Phase V.",
           liens: [
-            { label: "BassBuzz — « Your First Beginner Bass Lesson (7 Simple Steps) »", url: BB },
+            { label: "BassBuzz — Your First Beginner Bass Lesson (7 Simple Steps)", url: BB },
             { label: "🇪🇸 DeBajoEléctrico — Curso Nivel Básico", url: ES_CH },
-            { label: "🇪🇸 100 Lecciones — premières leçons", url: CL100 },
-            { label: "🛠️ Ouvrir l'accordeur local", url: "accordeur.html" }
+            { label: "🛠️ Accordeur local", url: "accordeur.html" }
           ]
         },
         {
           id: "l112",
           titre: "1.1.2 — Posture : assis, sangle, angle du manche",
-          texte: "Assis, la basse repose sur la cuisse, manche légèrement relevé (tête plus haute que le corps) ; poignets droits. La sangle se règle assis ET debout : l'instrument à la même hauteur dans les deux cas.",
+          texte: "La posture n'est pas de la cosmétique : un mauvais angle te coûte de la précision maintenant et des douleurs plus tard. L'objectif est simple — le même réglage marche assis et debout, pour ne jamais avoir à réapprendre.",
+          points: [
+            "Assis : la basse repose sur ta cuisse droite (si tu es droitier), le corps de l'instrument légèrement vers l'extérieur.",
+            "Le manche est légèrement relevé : la tête de l'instrument plus haute que le corps. C'est cet angle qui permet à ton poignet de rester droit.",
+            "Les deux poignets restent droits et relâchés : aucun pli cassé, aucune tension.",
+            "La sangle se règle assis ET debout : l'instrument doit être à la même hauteur dans les deux positions."
+          ],
+          astuce: "Si ta basse « glisse » quand tu changes de position, la sangle est trop longue : l'instrument doit tenir tout seul, tes mains ne font que jouer.",
           liens: [
-            { label: "BassBuzz — « 20 Tips I Wish I Knew as a Beginner Bassist »", url: BB },
+            { label: "BassBuzz — 20 Tips I Wish I Knew as a Beginner Bassist", url: BB },
             { label: "StudyBass — Bass Technique", url: "https://www.studybass.com/lessons/bass-technique/" },
             { label: "🇪🇸 Carlos Laiz — Cours desde cero (Zona Virtual)", url: CL }
           ]
@@ -45,9 +64,20 @@ const PHASE1 = {
         {
           id: "l113",
           titre: "1.1.3 — Économie de mouvement : petites mains, gros résultat",
-          texte: "Erreur n°1 : les grands gestes. Doigt d'attaque qui s'enfonce trop (son qui rebondit), doigts de frette qui décollent trop haut. Chaque geste se réduit au minimum : la propreté et la vitesse viennent de là, pas de la force.",
+          texte: "L'erreur n°1 du débutant est de faire de grands gestes. Or chaque millimètre inutile ajoute du bruit et de la lenteur. La propreté et, plus tard, la vitesse viennent de la réduction du geste, pas de la force.",
+          points: [
+            "Main droite : le doigt frappe la corde sans s'enfoncer loin — il ne faut pas qu'elle rebondisse contre la frette ou déclenche un bruit de claquement.",
+            "Main gauche : le doigt se pose juste derrière la frette visée et ne décolle que de quelques millimètres entre deux notes.",
+            "Les pouces sont des ancres : pouce de la main gauche derrière le manche (au milieu, en face des doigts), pouce de la main droite posé sur le micro ou l'arête du corps.",
+            "La force utile est minimale : presse juste assez pour que la note sonne claire, pas plus."
+          ],
+          etapes: [
+            "Joue une note lentement, écoute-la jusqu'au bout de sa résonance.",
+            "Refais-la en cherchant activement le plus petit mouvement qui produit exactement le même son.",
+            "Répète sur 8 notes : à chaque note, demande-toi « quel geste puis-je retirer ? »."
+          ],
           liens: [
-            { label: "BassBuzz — « Are Your Hands *too small* to Play Bass? »", url: BB },
+            { label: "BassBuzz — Are Your Hands *too small* to Play Bass? (5 BIG Mistakes)", url: BB },
             { label: "StudyBass — Bass Technique", url: "https://www.studybass.com/lessons/bass-technique/" },
             { label: "🇪🇸 Carlos Laiz — Digitación et erreurs courantes", url: CL }
           ]
@@ -55,19 +85,26 @@ const PHASE1 = {
         {
           id: "l114",
           titre: "1.1.4 — Les cinq erreurs de débutant à ne pas prendre",
-          texte: "Jouer trop fort pour « sonner comme l'album » (le son vient de l'ampli et des doigts), négliger annulaire et auriculaire, vouloir la vitesse avant la propreté, changer de ressource chaque semaine, ne jamais s'enregistrer.",
+          texte: "Ces pièges reviennent dans toutes les sources et dans tous les retours de la communauté. Les connaître maintenant te fait économiser des mois.",
+          points: [
+            "Jouer trop fort pour « sonner comme l'album » : le son d'une basse enregistrée vient de l'ampli, du réglage et de la qualité de l'attaque — pas de la violence. Un jeu trop fort crée du bruit et de la fatigue.",
+            "Négliger l'annulaire et l'auriculaire : la main gauche a quatre doigts et tu en utiliseras les quatre. Les intégrer dès la semaine 1 évite de devoir les apprivoiser en Phase II.",
+            "Vouloir la vitesse avant la propreté : une note propre à 60 bpm vaut dix notes brouillonnes à 120. La vitesse est une conséquence de la propreté, jamais l'inverse.",
+            "Changer de ressource chaque semaine : le contenu gratuit est abondant, mais le progrès vient de la répétition d'un même parcours. C'est exactement pour ça que ce programme existe.",
+            "Ne jamais s'enregistrer : l'oreille dans le jeu ne perçoit pas ce que l'oreille d'auditeur perçoit. L'enregistrement est ton seul professeur objectif — 30 secondes suffisent."
+          ],
           liens: [
-            { label: "BassBuzz — « Beginner Bass Mistakes (5 Tips to Suck Less) »", url: BB },
-            { label: "BassBuzz — « 5 Beginner Bass Myths (Busted) »", url: BB },
+            { label: "BassBuzz — Beginner Bass Mistakes (5 Tips to Suck Less)", url: BB },
+            { label: "BassBuzz — 5 Beginner Bass Myths (Busted)", url: BB },
             { label: "r/Bass FAQ — The Ultimate Beginner's Guide", url: "https://www.reddit.com/r/Bass/wiki/faq/" }
           ]
         }
       ],
       exercices: [
-        { id: "e11a", titre: "L'installation complète chronométrée", duree: "5 min", consigne: "Accorder → régler la sangle → vérifier la posture. Objectif : sous 5 min en semaine 4." },
-        { id: "e11b", titre: "Poser-des-notes propres", duree: "2×3 min", consigne: "Sur une corde, frettes 1 à 5, une note par temps, 60 bpm. Chaque note doit être claire, rien à côté." },
-        { id: "e11c", titre: "Réduire le geste", duree: "2×3 min", consigne: "Refaire l'exercice précédent en cherchant le plus petit mouvement qui produit la même note." },
-        { id: "e11d", titre: "« Seven Nation Army » version propreté", duree: "5 min", consigne: "Le riff déjà connu, lentement et proprement : chaque note sonne-t-elle pleine ?" }
+        { id: "e11a", titre: "L'installation complète chronométrée", duree: "5 min", consigne: "Accorder → régler la sangle → vérifier la posture. Objectif : l'ensemble sous 5 minutes en semaine 4. Chronomètre-toi pour voir le temps fondre." },
+        { id: "e11b", titre: "Poser-des-notes propres", duree: "2×3 min", consigne: "Sur une seule corde, de la frette 1 à la frette 5, une note par temps à 60 bpm. Après chaque note, pose-toi la question : « est-elle claire ? rien ne sonne à côté ? ». Utilise le métronome local." },
+        { id: "e11c", titre: "Réduire le geste", duree: "2×3 min", consigne: "Rejoue l'exercice précédent en cherchant à chaque note le plus petit mouvement qui produit la même note pleine." },
+        { id: "e11d", titre: "« Seven Nation Army » version propreté", duree: "5 min", consigne: "Le riff que tu connais déjà, joué lentement et proprement : chaque note doit sonner pleine, sans claquement parasite." }
       ],
       miniTests: [
         "La basse est accordée, vérifiée au diapason de référence, en moins de 5 minutes.",
@@ -85,18 +122,35 @@ const PHASE1 = {
         {
           id: "l121",
           titre: "1.2.1 — Le temps, la chose non négociable",
-          texte: "Un bassiste juste mais irrégulier déstabilise tout le monde ; un bassiste régulier mais avec une note décalée reste dans le morceau. Priorité absolue : la régularité, travaillée systématiquement au métronome.",
+          texte: "La basse relie le rythme et l'harmonie : elle est le pont entre la batterie et le reste. Conséquence directe : un bassiste juste mais irrégulier déstabilise tout le monde, alors qu'un bassiste régulier mais avec une note décalée reste dans le morceau. La régularité passe donc avant tout le reste — avant la justesse, avant la vitesse, avant les notes compliquées.",
+          points: [
+            "Le métronome n'est pas une punition, c'est un miroir : il te montre exactement où ton temps accélère ou traîne.",
+            "Travaille toujours au métronome dans les exercices de rythme — systématiquement, dès maintenant et pour tout le programme.",
+            "Écoute le métronome comme un musicien, pas comme un tuteur : ne le subis pas, joue avec lui."
+          ],
+          astuce: "Le test honnête : si tu n'entends plus le clic quand tu joues, c'est que tu es parfaitement dessus. S'il « réapparaît » de temps en temps, tu dérives.",
           liens: [
             { label: "StudyBass — Rhythm", url: "https://www.studybass.com/lessons/rhythm/" },
             { label: "StudyBass — Meter", url: "https://www.studybass.com/lessons/meter/" },
-            { label: "BassBuzz — « Practice THIS Daily (10 Mins) »", url: BB },
-            { label: "🛠️ Ouvrir le métronome local", url: "metronome.html" }
+            { label: "🛠️ Métronome local", url: "metronome.html" }
           ]
         },
         {
           id: "l122",
           titre: "1.2.2 — Les croches : le moteur du groove",
-          texte: "Une noire = 1 temps ; une croche coupe le temps en deux (1 & 2 & 3 & 4 &). La majorité des lignes débutants rock/pop/funk reposent sur ce flux. D'abord compter à voix haute, ensuite le sentir sans compter.",
+          texte: "Une noire vaut un temps. Une croche coupe ce temps en deux : « 1 et 2 et 3 et 4 et ». La grande majorité des lignes de basse rock, pop et funk de niveau débutant reposent entièrement sur ce flux de croches. Maîtriser ce découpage, c'est débloquer la lecture de la plupart des morceaux que tu voudras jouer.",
+          points: [
+            "Les nombres (1, 2, 3, 4) tombent sur les temps — ils coïncident avec le clic du métronome.",
+            "Les « et » tombent entre les clics, pile au milieu.",
+            "Compte d'abord à voix haute en jouant — c'est un travail vocal et physique, pas seulement mental.",
+            "Quand ça devient naturel, arrête de compter : le comptage a fait son travail, il reste dans le corps."
+          ],
+          etapes: [
+            "Métronome à 70 bpm, une corde au choix.",
+            "Joue une note par temps (des noires), en comptant « 1, 2, 3, 4 ».",
+            "Double : une note par croche, en comptant « 1 et 2 et 3 et 4 et ».",
+            "Monte à 80 bpm quand les deux versions sont régulières."
+          ],
           liens: [
             { label: "StudyBass — Rhythm", url: "https://www.studybass.com/lessons/rhythm/" },
             { label: "🇪🇸 100 Lecciones — leçons de rythme", url: CL100 }
@@ -105,29 +159,42 @@ const PHASE1 = {
         {
           id: "l123",
           titre: "1.2.3 — Lire une tablature en 2 minutes",
-          texte: "4 lignes = les 4 cordes (la plus grave en bas), les numéros = la frette à presser. C'est une carte : elle dit où jouer, pas quand — le rythme, c'est toi qui le tiens.",
+          texte: "La tablature est le texte courant des bassistes : la grande majorité des ressources gratuites l'utilisent. Sa logique tient en une phrase : quatre lignes représentent tes quatre cordes (la plus grave, E, en bas), et chaque numéro indique la frette à presser sur cette corde.",
+          points: [
+            "0 = corde à vide (on ne presse rien), 3 = 3e frette, etc.",
+            "La tab est une carte, pas une partition : elle dit OÙ jouer, pas QUAND. Le rythme, c'est toi qui le tiens — c'est précisément le rôle du travail du module précédent.",
+            "Le rythme écrit, lui, se lit sur partition standard — tu l'apprendras progressivement à partir de la Phase III. Rien d'urgent aujourd'hui.",
+            "Songsterr fait défiler la tab en temps réel avec le morceau : excellent pour vérifier que tu lis au bon endroit."
+          ],
           liens: [
-            { label: "StudyBass — Reading Music", url: "https://www.studybass.com/lessons/reading-music/" }
+            { label: "StudyBass — Reading Music", url: "https://www.studybass.com/lessons/reading-music/" },
+            { label: "Songsterr — tabs jouables synchronisées", url: "https://www.songsterr.com/?inst=bass" }
           ]
         },
         {
           id: "l124",
           titre: "1.2.4 — L'attaque : reposer sur la corde, pas tirer dans le vide",
-          texte: "Le doigt frappe la corde et vient se reposer sur la corde suivante (rest stroke) : c'est le son rond et contrôlé de la basse. Alternance index/majeur dès maintenant, même si ça paraît lent.",
+          texte: "Le geste signature de la basse : le doigt frappe la corde et vient se reposer sur la corde suivante (technique du rest stroke, « coup posé »). C'est ce qui donne à la basse son son rond, plein et contrôlé — et c'est aussi le meilleur moyen d'éviter les notes qui claquettent.",
+          points: [
+            "Jouant sur la corde G, le doigt repose sur D. Jouant sur E, il repose sur le micro ou s'arrête dans la main.",
+            "Deux doigts en alternance dès maintenant : index, majeur, index, majeur — toujours dans cet ordre, même aux tempos lents.",
+            "Ne tire jamais la corde vers l'extérieur : le mouvement est vers l'intérieur, traversant, puis il se pose.",
+            "Si ça paraît lent et maladroit au début, c'est normal : c'est le geste qui portera tout ton jeu futur."
+          ],
           liens: [
-            { label: "BassBuzz — « Are You Plucking the Wrong Way? (Bass Technique Showdown) »", url: BB },
+            { label: "BassBuzz — Are You Plucking the Wrong Way? (Bass Technique Showdown)", url: BB },
             { label: "StudyBass — Bass Technique", url: "https://www.studybass.com/lessons/bass-technique/" }
           ]
         }
       ],
       exercices: [
-        { id: "e12a", titre: "Croches au métronome", duree: "2×4 min", consigne: "1 note par croche (70 puis 80 bpm), alternance index/majeur. Compter « 1 & 2 &… » à voix haute la première semaine." },
-        { id: "e12b", titre: "Tab du jour", duree: "5 min", consigne: "Lire et jouer une tab simple prise dans les listes du module 1.4. Objectif : lecture à vue lente mais correcte." },
-        { id: "e12c", titre: "Alternance sans y penser", duree: "3 min", consigne: "Refaire les croches sans regarder sa main droite." },
-        { id: "e12d", titre: "« Seven Nation Army » avec métronome", duree: "5 min", consigne: "Le riff au métronome, 2 tempos (original puis un cran au-dessus)." }
+        { id: "e12a", titre: "Croches au métronome", duree: "2×4 min", consigne: "1 note par croche à 70 bpm puis 80 bpm, une corde au choix, alternance index/majeur. Compte « 1 et 2 et… » à voix haute la première semaine. Le métronome local fait ça exactement (subdivision : croches)." },
+        { id: "e12b", titre: "Tab du jour", duree: "5 min", consigne: "À chaque séance : lis et joue une tab simple prise dans les listes du module 1.4. Objectif : lecture à vue lente mais correcte, sans revenir en arrière." },
+        { id: "e12c", titre: "Alternance sans y penser", duree: "3 min", consigne: "Refais les croches du premier exercice sans regarder ta main droite. Vérifie à l'oreille que l'alternance index/majeur tient." },
+        { id: "e12d", titre: "« Seven Nation Army » avec métronome", duree: "5 min", consigne: "Le riff au métronome, d'abord au tempo d'origine, puis un cran au-dessus. La régularité passe avant le tempo." }
       ],
       miniTests: [
-        "32 croches consécutives régulières à 80 bpm, enregistrées : le métronome reste audible dans le jeu.",
+        "32 croches consécutives régulières à 80 bpm, enregistrées : le métronome reste audible dans le jeu, ni noyé ni doublé.",
         "Une tab inédite (jamais vue) lue et jouée correctement en moins de 10 minutes."
       ],
       morceau: "« Seven Nation Army » — au métronome, 2 tempos"
@@ -142,9 +209,14 @@ const PHASE1 = {
         {
           id: "l131",
           titre: "1.3.1 — Douze notes, ça se compte",
-          texte: "De frette en frette on avance d'un demi-ton : il n'existe que 12 notes, puis tout recommence (l'octave). Une note intermédiaire (♯/♭, même note, deux noms) partout sauf entre B-C et E-F.",
+          texte: "De frette en frette, on avance d'un demi-ton. Le système musical entier repose sur douze notes, puis tout recommence une octave plus haut. C'est tout : la théorie qui te semble infinie tient en douze cases et deux exceptions.",
+          points: [
+            "Les sept notes « naturelles » : A, B, C, D, E, F, G (soit la-do-si-ré-mi-fa-sol).",
+            "Entre presque chacune, il existe une note intermédiaire : le dièse (♯, un demi-ton plus haut) ou le bémol (♭, un demi-ton plus bas). A♯ et B♭ sont la même note, deux noms selon le contexte.",
+            "Les deux exceptions : il n'y a rien entre B et C, ni entre E et F. Ces paires sont déjà à un demi-ton l'une de l'autre.",
+            "Compte-les : 7 naturelles + 5 intermédiaires = 12 notes. Après la 12e, ça recommence (l'octave)."
+          ],
           liens: [
-            { label: "BassBuzz — module 3 (système des 12 notes)", url: BB },
             { label: "StudyBass — Basics", url: "https://www.studybass.com/lessons/basics/" },
             { label: "🇪🇸 DeBajoEléctrico — théorie (notas en el mástil)", url: ES_CH }
           ]
@@ -152,24 +224,42 @@ const PHASE1 = {
         {
           id: "l132",
           titre: "1.3.2 — Le manche est un motif qui se répète",
-          texte: "Pas 12 notes × 20 frettes : le motif se répète après la 12e frette (octave) et d'une corde à l'autre (E→A = A→D = D→G). On mémorise une zone, pas un manche.",
+          texte: "Apprendre 12 notes × 20 frettes paraît effrayant, et c'est inutile : le manche est construit sur des répétitions qui le réduisent à une petite zone à mémoriser.",
+          points: [
+            "Après la 12e frette, tout se répète exactement : la 13e frette est la même note que la corde à vide (l'octave).",
+            "D'une corde à l'autre, le motif est identique : ce qui est vrai de E vers A est vrai de A vers D et de D vers G (même écart entre toutes les cordes).",
+            "Conséquence : mémoriser une zone de 5 frettes sur 4 cordes, c'est connaître un motif transposable partout."
+          ],
           liens: [
-            { label: "BassBuzz — « Learn Your Bass Fretboard Notes (Easy Starter Method) »", url: BB },
+            { label: "BassBuzz — Learn Your Bass Fretboard Notes (Easy Starter Method)", url: BB },
             { label: "StudyBass — Basics", url: "https://www.studybass.com/lessons/basics/" }
           ]
         },
         {
           id: "l133",
           titre: "1.3.3 — Ancre ton manche : cordes à vide + frettes 3 et 5",
-          texte: "Mémoriser les cordes à vide (E-A-D-G), puis les frettes 3 (G-C-F-A♯) et 5 (A-D-G-C) : des repères-tremplins pour tout le reste.",
+          texte: "La méthode la plus efficace pour démarrer n'est pas d'apprendre tout d'un coup, mais d'installer des ancres : des notes dont tu es sûr à 100 %, et qui servent de tremplins pour déduire toutes les autres.",
+          points: [
+            "Ancres de niveau 1 : les cordes à vide — E, A, D, G (de la plus grave à la plus aiguë).",
+            "Ancres de niveau 2 : la frette 3 — G, C, F, A♯.",
+            "Ancres de niveau 3 : la frette 5 — A, D, G, C.",
+            "Tout le reste se déduit : une frette de plus = un demi-ton vers la note suivante. Depuis A (frette 5 de la corde E) : frette 6 = A♯, frette 7 = B."
+          ],
+          astuce: "Vise l'aisance, pas la récitation : les ancres doivent venir instantanément, même au milieu d'un morceau.",
           liens: [
-            { label: "BassBuzz — « Learn Your Bass Fretboard Notes »", url: BB }
+            { label: "BassBuzz — Learn Your Bass Fretboard Notes", url: BB }
           ]
         },
         {
           id: "l134",
           titre: "1.3.4 — Pourquoi c'est utile tout de suite",
-          texte: "Les tabs ne nomment pas les notes — mais pour communiquer (« on joue en E »), apprendre à l'oreille ou comprendre une gamme (Phase III), les noms des notes sont le vocabulaire commun.",
+          texte: "Les tablatures ne nomment jamais les notes — et c'est très bien pour jouer vite. Mais dès que tu voudras faire autre chose que lire, les noms deviennent le vocabulaire commun, et le vocabulaire ne s'improvise pas.",
+          points: [
+            "Communiquer : « on joue en E », « reste sur la fondamentale » — personne ne dit « frette 7, corde A ».",
+            "Apprendre à l'oreille (Phase V) : reconnaître « c'est un A » est la moitié du travail.",
+            "Comprendre une gamme (Phase III) : une gamme est une sélection de notes ; sans leur nom, pas de sélection possible.",
+            "Éviter le plafond de verre : les autodidactes qui sautent cette étape y reviennent presque toujours — à un moment où c'est plus coûteux."
+          ],
           liens: [
             { label: "StudyBass — Basics", url: "https://www.studybass.com/lessons/basics/" },
             { label: "🇪🇸 100 Lecciones — la théorie au service du répertoire", url: CL100 }
@@ -177,9 +267,9 @@ const PHASE1 = {
         }
       ],
       exercices: [
-        { id: "e13a", titre: "Je te nomme, tu joues", duree: "2×4 min", consigne: "« A, 3e corde » → trouver la note en ≤ 3 secondes, frettes 1-5. En boucle sur les 12 notes." },
-        { id: "e13b", titre: "Chromatique en nommant", duree: "3 min", consigne: "Jouer chaque frette 1-5 sur chaque corde en nommant la note à voix haute." },
-        { id: "e13c", titre: "Maintien des acquis", duree: "5 min", consigne: "Croches au métronome (la routine du module 1.2 reste en place)." }
+        { id: "e13a", titre: "Je te nomme, tu joues", duree: "2×4 min", consigne: "Choisis une note et une corde au hasard (« A, 3e corde ») et trouve-la en ≤ 3 secondes, frettes 1-5. Enchaîne les 12 notes en boucle. Utilise l'accordeur ou ton souvenir des ancres pour vérifier." },
+        { id: "e13b", titre: "Chromatique en nommant", duree: "3 min", consigne: "Joue chaque frette de 1 à 5 sur chaque corde en nommant la note à voix haute. Les hésitations te disent exactement où réviser." },
+        { id: "e13c", titre: "Maintien des acquis", duree: "5 min", consigne: "Croches au métronome (exercice du module 1.2) : les routines précédentes ne meurent jamais, elles deviennent ton échauffement permanent." }
       ],
       miniTests: [
         "10 notes demandées au hasard (frettes 1-5), toutes trouvées en ≤ 3 secondes chacune.",
@@ -192,22 +282,35 @@ const PHASE1 = {
       num: "1.4",
       titre: "Premier répertoire",
       semaine: 4,
-      objectif: "Assembler rythme, lecture et notes dans des morceaux réels. Ce module ne s'arrête jamais : chaque semaine contient désormais du répertoire.",
+      objectif: "Assembler rythme, lecture et notes dans des morceaux réels. Ce module ne s'arrête jamais : à partir d'ici, chaque semaine contient du répertoire.",
       lecons: [
         {
           id: "l141",
-          titre: "1.4.1 — Choisir dans les listes sourcées",
-          texte: "Trois réservoirs de riffs débutants gratuits. Règle de choix : un riff que tu connais déjà en tant qu'auditeur (l'oreille vérifie), dont la tab reste dans les frettes 1-5.",
+          titre: "1.4.1 — Choisir ses riffs : la règle des deux filtres",
+          texte: "Le répertoire n'est pas une récompense qu'on mérite à la fin, c'est l'outil principal d'apprentissage. Encore faut-il choisir les bons morceaux — deux filtres suffisent.",
+          points: [
+            "Filtre 1 — la connaissance : choisis un riff que tu connais déjà en tant qu'auditeur. Ton oreille est alors le professeur : elle sait immédiatement si ce que tu joues est juste.",
+            "Filtre 2 — la zone : la tab doit rester dans les frettes 1 à 5 travaillées au module 1.3. Si elle en sort, ce n'est pas un mauvais riff, c'est juste 3 semaines trop tôt.",
+            "Trois réservoirs sourcés et gratuits ci-dessous : les riffs « infratikables » de BassBuzz, les 30 riffs iconiques avec tabs fournies, et le top 20 de TalkingBass."
+          ],
           liens: [
-            { label: "BassBuzz — « 3 Beginner Bass Riffs (You Can't F**k Up) »", url: BB },
-            { label: "BassBuzz — « Top 30 Most Iconic Bass Riffs » (tabs fournies)", url: BB },
-            { label: "TalkingBass — « Top 20 Bass Riffs for Beginners »", url: TB }
+            { label: "BassBuzz — 3 Beginner Bass Riffs (You Can't F**k Up)", url: BB },
+            { label: "BassBuzz — Top 30 Most Iconic Bass Riffs (tabs fournies)", url: BB },
+            { label: "TalkingBass — Top 20 Bass Riffs for Beginners", url: TB }
           ]
         },
         {
           id: "l142",
           titre: "1.4.2 — La méthode d'apprentissage d'un riff (à réutiliser toute la vie)",
-          texte: "1) Écouter la ligne en boucle jusqu'à pouvoir la fredonner. 2) Lire la tab. 3) Jouer lentement, section par section, sans tempo. 4) Coller au métronome puis au morceau original. 5) Enregistrer et réécouter contre l'original.",
+          texte: "Un riff ne s'apprend pas en le jouant en boucle du début à la fin en se trompant. Il s'apprend par découpage et progressive — et cette méthode te servira pour chaque morceau des 6 prochains mois.",
+          etapes: [
+            "Écoute la ligne de basse en boucle, jusqu'à pouvoir la fredonner. Si tu ne peux pas la chanter, tu ne peux pas la jouer.",
+            "Lis la tab (Songsterr la fait défiler synchronisée au morceau). Repère visuellement les sections et les répétitions.",
+            "Joue très lentement, section par section, sans tempo. Chaque section doit être propre avant de passer à la suivante.",
+            "Colle au métronome, puis au morceau original — éventuellement ralenti : la propreté d'abord, le tempo ensuite.",
+            "Enregistre-toi et réécoute contre l'original. Note UNE chose à corriger la prochaine fois, pas dix."
+          ],
+          astuce: "Le déclic du module : « la dernière pratique, c'est apprendre des chansons » — toute la théorie des modules précédents existe pour servir ce moment (philosophie de 100 Lecciones).",
           liens: [
             { label: "Songsterr — tabs jouables synchronisées", url: "https://www.songsterr.com/?inst=bass" },
             { label: "StudyBass — Practicing", url: "https://www.studybass.com/lessons/practicing/" },
@@ -217,18 +320,24 @@ const PHASE1 = {
         {
           id: "l143",
           titre: "1.4.3 — Jouer « avec » le disque, pas à côté",
-          texte: "La cible : jouer en même temps que l'enregistrement et n'entendre qu'un seul bassiste. C'est la définition du groove pour un débutant : se fondre dans le morceau.",
+          texte: "Il y a deux façons de connaître un riff : pouvoir jouer ses notes, et pouvoir se fondre dans le morceau. La deuxième est la seule qui compte — c'est la définition du groove pour un débutant : quand on écoute l'ensemble, on n'entend qu'un seul bassiste.",
+          points: [
+            "La cible n'est pas « je peux jouer les notes », c'est « je joue en même temps que l'enregistrement et on n'entend qu'un seul bassiste ».",
+            "Travaille d'abord au tempo réduit avec le morceau : joué plus lentement mais ensemble vaut mieux que joué au bon tempo mais à côté.",
+            "Les écoutes comparatives (ta version contre l'original) te montrent précisément où tu précèdes ou traînes le temps.",
+            "Les vidéos « basse isolée » (piste de basse extraite du mix) aident l'oreille à savoir quoi écouter dans le morceau."
+          ],
           liens: [
-            { label: "BassBuzz — « 5 Beginner Bass Lines to Show Off With »", url: BB },
+            { label: "BassBuzz — 5 Beginner Bass Lines to Show Off With", url: BB },
             { label: "Cover Solutions — basse isolée par-dessus l'original", url: "https://www.youtube.com/results?search_query=Cover+Solutions+bass" }
           ]
         }
       ],
       exercices: [
-        { id: "e14a", titre: "Riff en cours, 3 sections", duree: "2×6 min", consigne: "Le riff de la semaine en 3 sections ; cible : chaque section bouclée proprement 3× de suite." },
-        { id: "e14b", titre: "Collage au morceau", duree: "5 min", consigne: "Jouer avec l'enregistrement original, même à tempo réduit." },
-        { id: "e14c", titre: "Enregistrement comparatif", duree: "3 min", consigne: "S'enregistrer, réécouter contre l'original, noter UNE chose à corriger la prochaine fois." },
-        { id: "e14d", titre: "Routine maintenue", duree: "5 min", consigne: "Croches au métronome + 5 notes à nommer : les routines des modules précédents deviennent l'échauffement permanent." }
+        { id: "e14a", titre: "Riff en cours, 3 sections", duree: "2×6 min", consigne: "Découpe le riff de la semaine en 3 sections. Cible : chaque section bouclée proprement 3 fois de suite avant de passer à la suivante." },
+        { id: "e14b", titre: "Collage au morceau", duree: "5 min", consigne: "Joue avec l'enregistrement original, même à tempo réduit. Objectif : tenir ensemble, pas vite." },
+        { id: "e14c", titre: "Enregistrement comparatif", duree: "3 min", consigne: "Enregistre-toi, réécoute contre l'original, note UNE chose à corriger la prochaine fois. Écris-la dans la note du module." },
+        { id: "e14d", titre: "Routine maintenue", duree: "5 min", consigne: "Croches au métronome + 5 notes à nommer : les routines des modules précédents deviennent l'échauffement permanent de toutes tes séances." }
       ],
       miniTests: [
         "Un riff complet joué en synchronisation avec le morceau original, enregistré.",

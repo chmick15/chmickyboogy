@@ -67,7 +67,14 @@ function renderModule(module) {
     h.push('<div class="lecon">');
     h.push('<label class="chk"><input type="checkbox" data-id="' + l.id + '"' + isDone + "> <strong>" + esc(l.titre) + "</strong></label>");
     h.push('<p class="texte">' + esc(l.texte) + "</p>");
-    h.push('<div class="liens">' + l.liens.map(linkHtml).join("") + "</div>");
+    if (l.points && l.points.length) {
+      h.push('<p class="lbl">Points clés</p><ul class="pts">' + l.points.map(p => "<li>" + esc(p) + "</li>").join("") + "</ul>");
+    }
+    if (l.etapes && l.etapes.length) {
+      h.push('<p class="lbl">Comment faire</p><ol class="pts">' + l.etapes.map(p => "<li>" + esc(p) + "</li>").join("") + "</ol>");
+    }
+    if (l.astuce) h.push('<p class="astuce">💡 ' + esc(l.astuce) + "</p>");
+    h.push('<p class="lbl lbl-support">Supports (facultatifs)</p><div class="liens">' + l.liens.map(linkHtml).join("") + "</div>");
     h.push('<div class="note-zone"><button class="ghost note-btn" data-note="' + l.id + '">📝 ' +
       (noteVal ? "Note enregistrée" : "Prendre des notes") + "</button>" +
       '<textarea class="note" data-note="' + l.id + '" rows="3" style="display:' + (noteVal ? "block" : "none") + '">' +
